@@ -1,4 +1,10 @@
-import { readFileSync, writeFileSync, mkdirSync, copyFileSync } from "node:fs";
+import {
+  readdirSync,
+  readFileSync,
+  writeFileSync,
+  mkdirSync,
+  copyFileSync,
+} from "node:fs";
 import assert from "node:assert/strict";
 
 const data = (name) =>
@@ -68,9 +74,45 @@ const year = (e) => [2024, 2025].includes(e.number);
 // Keep annual recaps adjacent to their original playlist neighbours.
 const rank = (e) => (year(e) ? (e.number === 2024 ? 55.5 : 98.5) : e.number);
 episodes.sort((a, b) => rank(b) - rank(a));
+// Preserve every citation, but count each creator only once per repository.
+const citations = new Map();
+function cite(creator, issue) {
+  for (const ref of issue.projects) {
+    assert(
+      /^[a-z0-9-]+\/[a-z0-9_.-]+$/i.test(ref) &&
+        ![".", ".."].includes(ref.split("/")[1]),
+    );
+    const key = ref.toLowerCase();
+    if (!paths.has(key)) paths.set(key, ref);
+    if (!citations.has(key)) citations.set(key, {});
+    const byCreator = citations.get(key);
+    (byCreator[creator] ??= []).push({
+      number: issue.number,
+      source: issue.source,
+    });
+  }
+}
+for (const issue of issues) cite("itcoffee66", issue);
+for (const file of readdirSync("data/hellogithub")
+  .filter((f) => f.endsWith(".json"))
+  .sort()) {
+  const issue = data("hellogithub/" + file.slice(0, -5));
+  assert(Number.isSafeInteger(issue.number) && file === issue.number + ".json");
+  assert(
+    issue.source ===
+      "https://hellogithub.com/periodical/volume/" + issue.number,
+  );
+  assert(
+    issue.projects.length > 0 &&
+      new Set(issue.projects.map((p) => p.toLowerCase())).size ===
+        issue.projects.length,
+  );
+  cite("hellogithub", issue);
+}
 const projects = [...paths.values()].map((path) => ({
   path,
   ...metadata[path],
+  citations: citations.get(path.toLowerCase()),
 }));
 assert(issues.length && projects.length);
 mkdirSync("public", { recursive: true });

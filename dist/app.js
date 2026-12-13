@@ -31,6 +31,19 @@ const icon = (d, f = "none") =>
 $("#search").innerHTML = icon(
   "M16 16l5 5M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0",
 );
+function references(p) {
+  return Object.entries(p.citations)
+    .map(([creator, items]) => {
+      const label = creator === "hellogithub" ? "HelloGitHub" : "IT咖啡馆";
+      return items
+        .map(
+          (item) =>
+            `<a href="${item.source}" target="_blank" rel="noopener">${label} #${item.number} ↗</a>`,
+        )
+        .join(" · ");
+    })
+    .join(" · ");
+}
 function card(p) {
   const { path, color = "#f1eee6", logo = "" } = p;
   const name = displayName(p);
@@ -39,7 +52,7 @@ function card(p) {
   return `<article><div class="row"><div class="logo" style="background:${color}">${logo ? `<svg viewBox="0 0 24 24">${logo}</svg>` : name.slice(0, 2).toUpperCase()}</div>
  <button class="save" data-save="${path}" aria-label="${t("Save", "收藏")} ${name}" aria-pressed="${saved.has(path)}">${icon("M5 4Q5 3 6 3H18Q19 3 19 4V21L12 16 5 21Z")}</button></div>
  <div><h3><a href="https://github.com/${path}" target="_blank" rel="noopener">${name}</a></h3><span class="owner">${path}</span></div>
- <p>${t(desc, translation)}</p><div class="links"><span class="tag">${t(en, cn)}</span><a href="https://github.com/${path}" target="_blank" rel="noopener">GitHub ↗</a></div></article>`;
+ <p>${t(desc, translation)}</p><div class="links"><span class="tag">${t(en, cn)}</span><a href="https://github.com/${path}" target="_blank" rel="noopener">GitHub ↗</a></div><div class="refs">${references(p)}</div></article>`;
 }
 
 function label(i) {
@@ -256,14 +269,20 @@ $("#search").onclick = () => {
     $("#results").innerHTML =
       projects
         .filter((p) =>
-          [p.path, p.name, ...(p.category || []), ...(p.description || [])]
+          [
+            p.path,
+            p.name,
+            ...Object.keys(p.citations),
+            ...(p.category || []),
+            ...(p.description || []),
+          ]
             .join(" ")
             .toLowerCase()
             .includes(q),
         )
         .map(
           (p) =>
-            `<a class="hit" href="https://github.com/${p.path}" target="_blank" rel="noopener">${p.path} ↗</a>`,
+            `<div class="hit"><a href="https://github.com/${p.path}" target="_blank" rel="noopener">${p.path} ↗</a><div class="refs">${references(p)}</div></div>`,
         )
         .join("") +
         matching(q)
