@@ -1,0 +1,4 @@
+.openai/
+public/
+node_modules/
+__pycache__/

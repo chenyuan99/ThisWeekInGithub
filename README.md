@@ -1,15 +1,35 @@
 # This Week in GitHub
 
-An independent bilingual project digest based on [IT咖啡馆’s weekly series](https://www.youtube.com/playlist?list=PLqkIviEoQbqO7K7lbC7u5-lBOVysGyirv). [Issue 141](https://www.youtube.com/watch?v=_NIE5FS_tF8) features FreeHand, AutoClip, Orca, CrossDesk and OpenUI. The archive indexes the 126 visible videos as of December 13, 2026. Videos remain on YouTube.
+[This Week in GitHub](https://thisweekingithub.com/) is an independent bilingual index of [IT咖啡馆’s weekly videos](https://www.youtube.com/playlist?list=PLqkIviEoQbqO7K7lbC7u5-lBOVysGyirv) and [written issues](https://github.com/itcoffee66/githubweekly). Search by issue number, topic or repository. Project bookmarks stay in the browser.
 
-## Run and deploy
+## Build and serve
 
-Serve `dist` with any static host. For local development, run `python3 -m http.server 8080 -d dist` and open http://localhost:8080. No build or API key is required. Use HTTP or HTTPS for embedded YouTube playback. Bookmarks and the language preference stay in the current browser.
+Use Node 20+ and Python 3.11+. No packages or network access are needed to build.
 
-## Update an issue
+```sh
+node build.mjs
+python3 -m http.server 8080 -d public
+```
 
-The archive is a snapshot. In dist/app.js append each new ID and corresponding issue number to the source arrays before reversal. Prepend the bilingual topic, replace the five project records and update the date and duration in render. The two annual recaps use years as their identifiers. Review the archive count and featured URL assertions in test.cjs when adding videos.
+Visit http://localhost:8080. Source assets live in dist. The generated public directory includes the catalog and is the only deployment output. Vercel reads vercel.json at the repository root. Connect the existing RiseWorks project this-week-in-github to this repository with production branch main for automatic production and branch previews.
+
+## Update the archive
+
+- data/issues.json records issue number, Shanghai publication date, editorial topic, GitHub paths and original source. The initial backfill covers issues 96–141. Sources for 140 and 141 are the creator's Bilibili videos pending publication of their articles.
+- data/videos.json records actual YouTube and Bilibili IDs by issue number. Use the creator's official uploads and check issue numbers before adding an ID. A missing platform falls back to the other. Annual recaps are identified by 2024 and 2025. English defaults to YouTube, Chinese to Bilibili when available.
+- data/projects.json provides optional bilingual editorial descriptions and artwork keyed by owner/repo. The build derives the full repository index from issue references, ignoring case. Articles without videos remain readable. The newest issue with project references becomes the homepage.
+
+The **Import IT Coffee issues** workflow checks the [Atom feed](https://itcoffee66.github.io/githubweekly/feed.xml) daily at 06:23 UTC or on manual dispatch from main. For unseen issues it fetches the publisher's Markdown because the feed lacks project URLs. To run locally use `python3 -B scripts/sync_weekly.py`, then rebuild. Existing selections are preserved. If the feed is stale, enter source-verified issues manually. Video IDs require separate verification.
+
+A changed catalog is proposed on an automation branch for review. If the GitHub Actions token cannot create PRs, follow the compare link in the run summary. Review project links, publication date and bilingual details before merging. The workflow does not merge content automatically.
 
 ## Test
 
-With Node 20+, run `npm install --no-save --package-lock=false jsdom@24` followed by `node test.cjs`. The smoke test exercises DOM interactions with mocked canvas and dialog APIs. Check responsive layout and YouTube playback separately in a browser.
+```sh
+python3 -B -m unittest discover -s tests
+node build.mjs
+npm install --no-save --package-lock=false jsdom@24
+node test.cjs
+```
+
+The DOM tests mock the canvas and modal APIs and check player URLs. Embedded playback depends on the provider and visitor's network.

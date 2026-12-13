@@ -1,0 +1,67 @@
+{
+  "microsoft/FreeHand": {
+    "name": "FreeHand",
+    "category": [
+      "AI agents",
+      "智能体"
+    ],
+    "description": [
+      "A minimal framework from Microsoft for running AI agents and connecting them to tools.",
+      "微软的轻量级智能体框架，用于运行智能体并连接工具。"
+    ],
+    "color": "#f5f4ef",
+    "logo": "<path fill=\"#f35325\" d=\"M2 2h9v9H2z\"/><path fill=\"#81bc06\" d=\"M13 2h9v9h-9z\"/><path fill=\"#05a6f0\" d=\"M2 13h9v9H2z\"/><path fill=\"#ffba08\" d=\"M13 13h9v9h-9z\"/>"
+  },
+  "zhouxiaoka/autoclip": {
+    "name": "AutoClip",
+    "category": [
+      "Video",
+      "视频"
+    ],
+    "description": [
+      "Turn long videos into short clips with AI that picks out highlights and cuts them into segments.",
+      "用 AI 识别长视频中的精彩段落，自动剪成短片。"
+    ],
+    "color": "#e9e2ff",
+    "logo": "<path fill=\"#7242dd\" d=\"M3 3l15 9-15 9zM16 3h5v5h-5zM16 16h5v5h-5z\"/>"
+  },
+  "stablyai/orca": {
+    "name": "Orca",
+    "category": [
+      "AI agents",
+      "智能体"
+    ],
+    "description": [
+      "Run multiple coding agents in parallel and coordinate their work from one place.",
+      "同时运行多个编程智能体，在一处协调各自的任务。"
+    ],
+    "color": "#d8edff",
+    "logo": "<path fill=\"#1458ae\" d=\"M1 16Q3 8 12 8L9 3Q15 3 17 9Q20 10 22 7Q22 12 19 14Q16 22 1 16\"/><ellipse cx=\"8\" cy=\"13\" rx=\"3\" ry=\"1.4\" fill=\"white\"/>"
+  },
+  "kunkundi/crossdesk": {
+    "name": "CrossDesk",
+    "category": [
+      "Remote desktop",
+      "远程桌面"
+    ],
+    "description": [
+      "Connect to another computer and control its desktop across operating systems.",
+      "跨系统连接另一台电脑，远程操作桌面。"
+    ],
+    "color": "#ddf3df",
+    "logo": "<path stroke=\"#278450\" stroke-width=\"2\" fill=\"none\" d=\"M2 4h20v13H2zM7 21h10M12 17v4M6 11h12l-4-4\"/>"
+  },
+  "thesysdev/openui": {
+    "name": "OpenUI",
+    "category": [
+      "Frontend",
+      "前端"
+    ],
+    "description": [
+      "Render AI responses as interactive interfaces so users can work with the results directly.",
+      "把 AI 回复渲染成交互界面，让用户直接操作结果。"
+    ],
+    "color": "#ffe2cf",
+    "logo": "<path fill=\"#ec6427\" d=\"M2 2h20v6H2zm0 8h8v12H2zm10 0h10v12H12z\"/>"
+  }
+}
