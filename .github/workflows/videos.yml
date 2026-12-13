@@ -1,0 +1,28 @@
+name: Discover IT Coffee videos
+on:
+  schedule:
+    - cron: '53 6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/videos.py']
+permissions:
+  contents: write
+  pull-requests: write
+concurrency: video-discovery
+jobs:
+  videos:
+    if: github.ref == 'refs/heads/main' && !github.event.repository.fork
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - run: python3 -B -m scripts.videos
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      - run: node build.mjs
+      - run: bash scripts/propose.sh videos 'Review newly discovered IT Coffee videos' data/videos.json
+        env:
+          GH_TOKEN: ${{ github.token }}
