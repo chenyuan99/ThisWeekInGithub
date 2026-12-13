@@ -1,0 +1,602 @@
+[
+  {
+    "number": 141,
+    "date": "2026-12-12",
+    "title": "FreeHand、视频切片、远程桌面与生成式界面",
+    "projects": [
+      "microsoft/FreeHand",
+      "zhouxiaoka/autoclip",
+      "stablyai/orca",
+      "kunkundi/crossdesk",
+      "thesysdev/openui"
+    ],
+    "source": "https://www.bilibili.com/video/BV18GyPzdEiH/"
+  },
+  {
+    "number": 140,
+    "date": "2026-11-28",
+    "title": "音视频生成、本地剪辑与论文写作",
+    "projects": [
+      "SandAI-org/MAGI-2-preview",
+      "elementalsouls/Claude-BugHunter",
+      "kajisho5/ffmpeg-skill",
+      "XiaoYouChR/Ghost-Downloader-3",
+      "google-research/paper-orchestra"
+    ],
+    "source": "https://www.bilibili.com/video/BV1pz1tzJE2p/"
+  },
+  {
+    "number": 139,
+    "date": "2026-11-21",
+    "title": "个人账本、交互协议与代码评审",
+    "projects": [
+      "we-promise/sure",
+      "ag-ui-protocol/ag-ui",
+      "google/elephant-goldfish-model",
+      "GoogleChrome/modern-web-guidance-src",
+      "NVIDIA/auto-ontology"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/139.html"
+  },
+  {
+    "number": 138,
+    "date": "2026-11-14",
+    "title": "多智能体工作台、网页采集与界面设计",
+    "projects": [
+      "milind-soni/OpenMausBot",
+      "pingdotgg/t3code",
+      "Renhuai123/ziwei-doushu",
+      "D4Vinci/Scrapling",
+      "meta/astryx"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/138.html"
+  },
+  {
+    "number": 137,
+    "date": "2026-11-07",
+    "title": "DeepSeek 超级智能体、搜索优化与图像分层",
+    "projects": [
+      "deepseek-ai/dsh-superagent-prototype",
+      "AgriciDaniel/claude-seo",
+      "awesome-dsh-plugin/awesome-dsh-plugin",
+      "shitagaki-lab/see-through"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/137.html"
+  },
+  {
+    "number": 136,
+    "date": "2026-10-31",
+    "title": "分层推理、OpenCode 与人形机器人",
+    "projects": [
+      "Niko1221/Strata",
+      "deepseek-ai/DeepInfer",
+      "anomalyco/opencode",
+      "Roboparty/RP1",
+      "anhao/ai-pose-gallery-zh"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/136.html"
+  },
+  {
+    "number": 135,
+    "date": "2026-10-17",
+    "title": "艺术创作、技术图解与演示文稿",
+    "projects": [
+      "storytold/artcraft",
+      "wheresryan22/anatomy",
+      "mvschwarz/openrig",
+      "hugohe3/ppt-master",
+      "AnkioTomas/qqpet"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/135.html"
+  },
+  {
+    "number": 134,
+    "date": "2026-10-10",
+    "title": "着色器、界面设计与健身记录",
+    "projects": [
+      "shader-effects-inc/shaders",
+      "boykopovar/AnyPS5",
+      "morluto/rea",
+      "pbakaus/impeccable",
+      "DuarteSantos8/openGym"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/134.html"
+  },
+  {
+    "number": 133,
+    "date": "2026-10-03",
+    "title": "智能体管理、视频编辑与行情追踪",
+    "projects": [
+      "paperclipai/paperclip",
+      "browser-use/video-use",
+      "TencentCloud/Octop",
+      "Open-Dev-Society/OpenStock",
+      "t8y2/dbx"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/133.html"
+  },
+  {
+    "number": 132,
+    "date": "2026-09-26",
+    "title": "办公组件、智能体集群与长期记忆",
+    "projects": [
+      "NandhaKishorM/laya",
+      "cloudflare/security-audit-skill",
+      "dream-num/univer",
+      "google/ax",
+      "vectorize-io/hindsight"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/132.html"
+  },
+  {
+    "number": 131,
+    "date": "2026-09-19",
+    "title": "专注辅助、飞书命令行与 CAD 建模",
+    "projects": [
+      "ayghri/i-have-adhd",
+      "larksuite/cli",
+      "JustVugg/colibri",
+      "earthtojake/text-to-cad",
+      "abue-ammar/tinycast"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/131.html"
+  },
+  {
+    "number": 130,
+    "date": "2026-09-12",
+    "title": "架构制图、交互课堂与语音工作室",
+    "projects": [
+      "tt-a1i/archify",
+      "bilawalsidhu/gods-eye-view",
+      "THU-MAIC/OpenMAIC",
+      "K-Dense-AI/scientific-agent-skills",
+      "debpalash/VoiceStudio"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/130.html"
+  },
+  {
+    "number": 129,
+    "date": "2026-08-29",
+    "title": "图像提示词、Codex 与 Apache Maka",
+    "projects": [
+      "chaitanyagiri/munder-difflin",
+      "freestylefly/awesome-gpt-image-2",
+      "openai/codex",
+      "apache/maka",
+      "tashfeenahmed/freellmapi"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/129.html"
+  },
+  {
+    "number": 128,
+    "date": "2026-08-22",
+    "title": "三维场景、Linux 桌面与本地推理",
+    "projects": [
+      "img2threejs/img2threejs",
+      "basecamp/omarchy",
+      "jundot/omlx",
+      "NVIDIA-NeMo/Switchyard",
+      "cactus-compute/needle"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/128.html"
+  },
+  {
+    "number": 127,
+    "date": "2026-08-15",
+    "title": "DeepSeek Harness、技术制图与团队协作",
+    "projects": [
+      "deepseek-ai/deepseek-harness",
+      "cathrynlavery/diagram-design",
+      "PrimeIntellect-ai/prime-agent",
+      "macro-inc/macro",
+      "semantica-agi/semantica"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/127.html"
+  },
+  {
+    "number": 126,
+    "date": "2026-08-08",
+    "title": "PDF 解析、共享记忆与低显存推理",
+    "projects": [
+      "firecrawl/pdf-inspector",
+      "TencentCloud/TencentDB-Agent-Memory",
+      "lyogavin/airllm",
+      "zhaoxuya520/reverse-skill"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/126.html"
+  },
+  {
+    "number": 125,
+    "date": "2026-08-01",
+    "title": "从零构建工具、离线聊天与代码评审",
+    "projects": [
+      "codecrafters-io/build-your-own-x",
+      "permissionlesstech/bitchat",
+      "alibaba/open-code-review",
+      "bojieli/ai-agent-book",
+      "virgiliojr94/book-to-skill"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/125.html"
+  },
+  {
+    "number": 124,
+    "date": "2026-07-25",
+    "title": "Kimi Code、模型路由与应用部署",
+    "projects": [
+      "MoonshotAI/kimi-code",
+      "diegosouzapw/OmniRoute",
+      "oblien/openship",
+      "Nutlope/hallmark",
+      "block/buzz"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/124.html"
+  },
+  {
+    "number": 123,
+    "date": "2026-07-18",
+    "title": "语音转写、编程智能体与设计规范",
+    "projects": [
+      "OpenMOSS/MOSS-Transcribe-Diarize",
+      "stablyai/orca",
+      "VoltAgent/awesome-design-md",
+      "HKUDS/Vibe-Trading",
+      "hasaneyldrm/exercises-dataset"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/123.html"
+  },
+  {
+    "number": 122,
+    "date": "2026-07-11",
+    "title": "求职工具、图像编辑与会议纪要",
+    "projects": [
+      "MadsLorentzen/ai-job-search",
+      "Diolinux/PhotoGIMP",
+      "JuliusBrussee/caveman",
+      "Zackriya-Solutions/meetily",
+      "iOfficeAI/OfficeCLI"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/122.html"
+  },
+  {
+    "number": 121,
+    "date": "2026-07-04",
+    "title": "推理加速、界面规范与开发资源",
+    "projects": [
+      "deepseek-ai/DeepSpec",
+      "google-labs-code/design.md",
+      "xbtlin/ai-berkshire",
+      "usestrix/strix",
+      "ripienaar/free-for-dev"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/121.html"
+  },
+  {
+    "number": 120,
+    "date": "2026-06-27",
+    "title": "视频剪辑、代码记忆与信息检索",
+    "projects": [
+      "calesthio/OpenMontage",
+      "soxoj/maigret",
+      "Panniantong/Agent-Reach",
+      "DeusData/codebase-memory-mcp",
+      "OpenCut-app/OpenCut"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/120.html"
+  },
+  {
+    "number": 119,
+    "date": "2026-06-20",
+    "title": "工程技能、苹果容器与客服系统",
+    "projects": [
+      "addyosmani/agent-skills",
+      "apple/container",
+      "NVIDIA/cosmos",
+      "chatwoot/chatwoot",
+      "iptv-org/iptv"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/119.html"
+  },
+  {
+    "number": 118,
+    "date": "2026-06-13",
+    "title": "求职助手、知识管理与文件化规划",
+    "projects": [
+      "pewdiepie-archdaemon/odysseus",
+      "santifer/career-ops",
+      "refactoringhq/tolaria",
+      "OthmanAdi/planning-with-files",
+      "p-e-w/heretic"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/118.html"
+  },
+  {
+    "number": 117,
+    "date": "2026-06-06",
+    "title": "开源设计、上下文压缩与英语学习",
+    "projects": [
+      "nexu-io/open-design",
+      "chopratejas/headroom",
+      "Leonxlnx/taste-skill",
+      "byoungd/English-level-up-tips",
+      "rohitg00/ai-engineering-from-scratch"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/117.html"
+  },
+  {
+    "number": 116,
+    "date": "2026-05-30",
+    "title": "长期记忆、视频生成与论文研究",
+    "projects": [
+      "EverMind-AI/EverOS",
+      "esengine/DeepSeek-Reasonix",
+      "heygen-com/hyperframes",
+      "Lum1104/Understand-Anything",
+      "Imbad0202/academic-research-skills"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/116.html"
+  },
+  {
+    "number": 115,
+    "date": "2026-05-23",
+    "title": "代码图谱、命令行工具与空间建图",
+    "projects": [
+      "tinyhumansai/openhuman",
+      "colbymchenry/codegraph",
+      "CloakHQ/CloakBrowser",
+      "HKUDS/CLI-Anything",
+      "Robbyant/lingbot-map"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/115.html"
+  },
+  {
+    "number": 114,
+    "date": "2026-05-16",
+    "title": "DeepSeek 终端、电子签名与三维编辑",
+    "projects": [
+      "Hmbown/DeepSeek-TUI",
+      "anthropics/financial-services",
+      "docusealco/docuseal",
+      "datawhalechina/easy-vibe",
+      "playcanvas/supersplat"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/114.html"
+  },
+  {
+    "number": 113,
+    "date": "2026-05-01",
+    "title": "智能终端、编程技能与视频生成",
+    "projects": [
+      "warpdotdev/warp",
+      "Z4nzu/hackingtool",
+      "mattpocock/skills",
+      "ComposioHQ/awesome-codex-skills",
+      "AIDC-AI/Pixelle-Video"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/113.html"
+  },
+  {
+    "number": 112,
+    "date": "2026-04-25",
+    "title": "图像提示词、金融终端与个性化辅导",
+    "projects": [
+      "EvoLinkAI/awesome-gpt-image-2-prompts",
+      "Fincept-Corporation/FinceptTerminal",
+      "HKUDS/DeepTutor",
+      "chrislgarry/Apollo-11"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/112.html"
+  },
+  {
+    "number": 111,
+    "date": "2026-04-14",
+    "title": "智能体协作、语音合成与文档转换",
+    "projects": [
+      "forrestchang/andrej-karpathy-skills",
+      "multica-ai/multica",
+      "OpenBMB/VoxCPM",
+      "microsoft/markitdown",
+      "tobi/qmd"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/111.html"
+  },
+  {
+    "number": 110,
+    "date": "2026-04-11",
+    "title": "端侧模型、长期记忆与屏幕录制",
+    "projects": [
+      "ultraworkers/claw-code",
+      "Yeachan-Heo/oh-my-codex",
+      "google-ai-edge/gallery",
+      "milla-jovovich/mempalace",
+      "NousResearch/hermes-agent",
+      "siddharthvaddem/openscreen"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/110.html"
+  },
+  {
+    "number": 109,
+    "date": "2026-04-03",
+    "title": "文本排版、Claude Code 教程与空间设计",
+    "projects": [
+      "anthropics/claude-code",
+      "chenglou/pretext",
+      "luongnv89/claude-howto",
+      "pascalorg/editor"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/109.html"
+  },
+  {
+    "number": 108,
+    "date": "2026-03-27",
+    "title": "离线知识库、网页助手与虚拟课堂",
+    "projects": [
+      "affaan-m/everything-claude-code",
+      "Crosstalk-Solutions/project-nomad",
+      "shareAI-lab/learn-claude-code",
+      "alibaba/page-agent",
+      "THU-MAIC/OpenMAIC"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/108.html"
+  },
+  {
+    "number": 107,
+    "date": "2026-03-20",
+    "title": "模型评测、智能体分工与上下文管理",
+    "projects": [
+      "promptfoo/promptfoo",
+      "msitarzewski/agency-agents",
+      "VoltAgent/awesome-openclaw-skills",
+      "jarrodwatts/claude-hud",
+      "volcengine/OpenViking"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/107.html"
+  },
+  {
+    "number": 106,
+    "date": "2026-03-07",
+    "title": "个人助理、无线感知与代码图谱",
+    "projects": [
+      "agentscope-ai/CoPaw",
+      "ruvnet/RuView",
+      "koala73/worldmonitor",
+      "abhigyanpatwari/GitNexus",
+      "bytedance/deer-flow"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/106.html"
+  },
+  {
+    "number": 105,
+    "date": "2026-02-28",
+    "title": "本地助手、语音工作室与代码配图",
+    "projects": [
+      "zeroclaw-labs/zeroclaw",
+      "jamiepine/voicebox",
+      "QwenLM/Qwen3.5",
+      "vxcontrol/pentagi",
+      "carbon-app/carbon"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/105.html"
+  },
+  {
+    "number": 104,
+    "date": "2026-02-14",
+    "title": "GLM-5、编程工具切换与财务分析",
+    "projects": [
+      "zai-org/GLM-5",
+      "farion1231/cc-switch",
+      "KeygraphHQ/shannon",
+      "pydantic/monty",
+      "virattt/dexter"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/104.html"
+  },
+  {
+    "number": 103,
+    "date": "2026-02-07",
+    "title": "轻量助手、聊天记录分析与视觉智能体",
+    "projects": [
+      "HKUDS/nanobot",
+      "stewyegge/beads",
+      "helledogua/ChatLab",
+      "GetStream/Vision-Agents",
+      "debugtheworldbot/keyStats"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/103.html"
+  },
+  {
+    "number": 102,
+    "date": "2026-01-31",
+    "title": "OpenClaw、程序化视频与文档检索",
+    "projects": [
+      "openclaw/openclaw",
+      "remotion-dev/remotion",
+      "VectifyAI/PageIndex",
+      "google/langextract"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/102.html"
+  },
+  {
+    "number": 101,
+    "date": "2026-01-24",
+    "title": "多智能体协作、数据工程课程与浏览器调试",
+    "projects": [
+      "itcoffee66/githubweekly",
+      "eigent-ai/eigent",
+      "DataTalksClub/data-engineering-zoomcamp",
+      "ChromeDevTools/chrome-devtools-mcp",
+      "nextlevelbuilder/ui-ux-pro-max-skill",
+      "VoidmatrixHeathcliff/VoidNovelEngine"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/101.html"
+  },
+  {
+    "number": 100,
+    "date": "2026-01-03",
+    "title": "OpenCode、桌面智能体与照片备份",
+    "projects": [
+      "anomalyco/opencode",
+      "obra/superpowers",
+      "bytedance/UI-TARS-desktop",
+      "MiroMindAI/MiroThinker",
+      "icloud-photos-downloader/icloud_photos_downloader",
+      "wechat-article/wechat-article-exporter"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/100.html"
+  },
+  {
+    "number": 99,
+    "date": "2026-01-03",
+    "title": "编程看板、生成式界面与简历排版",
+    "projects": [
+      "BloopAI/vibe-kanban",
+      "anthropics/skills",
+      "google/A2UI",
+      "tw93/Mole",
+      "sinelaw/fresh",
+      "rendercv/rendercv"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/99.html"
+  },
+  {
+    "number": 98,
+    "date": "2025-12-20",
+    "title": "文档知识库、语音合成与桌面环境",
+    "projects": [
+      "Tencent/WeKnora",
+      "microsoft/VibeVoice",
+      "thedotmack/claude-mem",
+      "nicotsx/zerobyte",
+      "jellyfin/jellyfin-desktop",
+      "pop-os/cosmic-epoch"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/98.html"
+  },
+  {
+    "number": 97,
+    "date": "2025-12-13",
+    "title": "手机自动化、流程图绘制与看板协作",
+    "projects": [
+      "zai-org/Open-AutoGLM",
+      "DayuanJiang/next-ai-draw-io",
+      "agentsmd/agents.md",
+      "basecamp/fizzy",
+      "KaijuEngine/kaiju",
+      "TianxingChen/Embodied-AI-Guide"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/97.html"
+  },
+  {
+    "number": 96,
+    "date": "2025-12-06",
+    "title": "图像与视频生成、个人知识库和 Nginx 管理",
+    "projects": [
+      "black-forest-labs/flux2",
+      "Tencent-Hunyuan/HunyuanVideo",
+      "topoteretes/cognee",
+      "RoversX/LaunchNext",
+      "gamosoft/NoteDiscovery",
+      "NginxProxyManager/nginx-proxy-manager"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/96.html"
+  }
+]

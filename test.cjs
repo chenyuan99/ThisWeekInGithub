@@ -1,7 +1,7 @@
 const { JSDOM } = require("jsdom");
 const fs = require("node:fs"),
   assert = require("node:assert/strict");
-const { window: w } = new JSDOM(fs.readFileSync("dist/index.html", "utf8"), {
+const { window: w } = new JSDOM(fs.readFileSync("public/index.html", "utf8"), {
   url: "https://example.org/",
   runScripts: "outside-only",
 });
@@ -12,42 +12,73 @@ w.HTMLCanvasElement.prototype.getContext = () => ({ fillRect() {} });
 w.HTMLDialogElement.prototype.showModal = function () {
   this.open = true;
 };
-for (const file of ["art", "app"])
-  w.eval(fs.readFileSync("dist/" + file + ".js", "utf8"));
-assert.equal(count("article"), 5);
+w.eval(
+  ["art", "catalog", "app"]
+    .map((file) => fs.readFileSync("public/" + file + ".js", "utf8"))
+    .join("\n"),
+);
+const videos = require("./data/videos.json"),
+  issues = require("./data/issues.json");
+const total = new Set([...videos, ...issues].map((e) => e.number)).size;
+assert.equal(count("article"), issues[0].projects.length);
 $(".save").click();
-assert.equal(JSON.parse(w.localStorage.picks)[0], "microsoft/FreeHand");
+assert.equal(JSON.parse(w.localStorage.picks)[0], issues[0].projects[0]);
 $(".switch button:last-child").click();
 assert.ok($(".grid.list"));
 $(".hero button").click();
-assert.ok($("iframe").src.includes("_NIE5FS_tF8"));
+assert.equal(count(".repo"), issues[0].projects.length);
 function page(hash) {
   w.location.hash = hash;
   w.onhashchange();
 }
 page("saved");
 assert.equal(count("article"), 1);
+w.document.querySelector("dialog").open = false;
 $(".save").click();
 assert.equal(count("article"), 0);
 page("archive");
 assert.equal(count(".episode"), 12);
 while ($("#more").style.display !== "none") $("#more").click();
-assert.equal(count(".episode"), 126);
-for (const select of ["img", ".number"])
+assert.equal(count(".episode"), total);
+for (const select of [".number"])
   assert.equal(
     new Set(
       [...w.document.querySelectorAll(select)].map(
         (n) => n.src || n.textContent,
       ),
     ).size,
-    126,
+    total,
   );
 $("#filter").value = "111";
 $("#filter").oninput();
 assert.equal(count(".episode"), 1);
 $(".episode").click();
 assert.ok($("iframe").src.includes("MreEoXnLysc"));
+const openIssue = (n) => {
+  $("#filter").value = String(n);
+  $("#filter").oninput();
+  assert.equal(count(".episode"), 1);
+  $(".episode").click();
+};
+openIssue(141);
+assert.match($("iframe").src, /_NIE5FS_tF8/);
+$('[data-platform="Bilibili"]').click();
+assert.match($("iframe").src, /BV18GyPzdEiH/);
+assert.equal(count(".repo"), 5);
+$(".repo .save").click();
+assert.equal($(".repo .save").getAttribute("aria-pressed"), "true");
+openIssue(123);
+assert.match($("iframe").src, /bilibili/);
+assert.equal(count(".players button"), 1);
 $("#language").click();
+page("archive");
+openIssue(141);
+assert.match($("iframe").src, /bilibili/);
+openIssue(videos.find(v=>v.youtube&&!v.bilibili).number);
+assert.match($("iframe").src, /youtube/);
+$("#filter").value = "paper-orchestra";
+$("#filter").oninput();
+assert.match($(".episode").textContent, /140/);
 assert.match($("h2").textContent, /往期/);
 $("#search").click();
 $("#query").value = "AutoClip";
