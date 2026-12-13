@@ -2,7 +2,7 @@ name: Import IT Coffee issues
 
 on:
   schedule:
-    - cron: '23 6 * * *'
+    - cron: '23 6 * * 6'
   workflow_dispatch:
 
 permissions:
