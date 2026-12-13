@@ -19,7 +19,7 @@ Visit http://localhost:8080. Source assets live in dist. The generated public di
 - data/videos.json records actual YouTube and Bilibili IDs by issue number. Use the creator's official uploads and check issue numbers before adding an ID. A missing platform falls back to the other. Annual recaps are identified by 2024 and 2025. English defaults to YouTube, Chinese to Bilibili when available.
 - data/projects.json provides optional bilingual editorial descriptions and artwork keyed by owner/repo. The build derives the full repository index from issue references, ignoring case. Articles without videos remain readable. The newest issue with project references becomes the homepage.
 
-The **Import IT Coffee issues** workflow checks the [Atom feed](https://itcoffee66.github.io/githubweekly/feed.xml) daily at 06:23 UTC or on manual dispatch from main. For unseen issues it fetches the publisher's Markdown because the feed lacks project URLs. To run locally use `python3 -B scripts/sync_weekly.py`, then rebuild. Existing selections are preserved. If the feed is stale, enter source-verified issues manually. Video IDs require separate verification.
+The **Import IT Coffee issues** workflow checks the [Atom feed](https://itcoffee66.github.io/githubweekly/feed.xml) each Saturday at 06:23 UTC or on manual dispatch from main. For unseen issues it fetches the publisher's Markdown because the feed lacks project URLs. To run locally use `python3 -B scripts/sync_weekly.py`, then rebuild. Existing selections are preserved. If the feed is stale, enter source-verified issues manually. Video IDs require separate verification.
 
 A changed catalog is proposed on an automation branch for review. If the GitHub Actions token cannot create PRs, follow the compare link in the run summary. Review project links, publication date and bilingual details before merging. The workflow does not merge content automatically.
 
@@ -40,8 +40,8 @@ All schedules use UTC. Each collector also supports manual dispatch on main.
 
 | Schedule | Local command | Output |
 | --- | --- | --- |
-| Daily 06:23 | `python3 -B scripts/sync_weekly.py` | IT Coffee articles |
-| Daily 06:53 | `python3 -B -m scripts.videos` | Missing video IDs by issue |
+| Saturday 06:23 | `python3 -B scripts/sync_weekly.py` | IT Coffee articles |
+| Saturday 06:53 | `python3 -B -m scripts.videos` | Missing video IDs by issue |
 | Saturday 07:13 | `python3 -B -m scripts.sources` | HelloGitHub citations from recent editions |
 | Sunday 07:41 | `python3 -B -m scripts.snapshot` | Dated health metrics for both catalogs |
 
