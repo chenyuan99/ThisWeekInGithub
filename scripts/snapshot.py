@@ -3,11 +3,12 @@ import json
 import os
 import re
 import time
-from datetime import date, datetime, timezone
+from datetime import datetime, timezone
 from urllib.error import HTTPError
 from urllib.request import Request, build_opener
 
 from scripts.catalog import DATA, Coffee, canonical, read, save
+from scripts.sources import HelloGitHub, index
 from scripts.sync_weekly import NoRedirect
 
 FIELDS = """
@@ -100,7 +101,5 @@ def collect(paths, day, directory=DATA / "snapshots", fetch=repositories, count=
 
 
 if __name__ == "__main__":
-    refs = [p for issue in Coffee().discover() for p in issue.projects]
-    for item in (DATA / "hellogithub").glob("*.json"):
-        refs.extend(read(item)["projects"])
+    refs = index(Coffee(), HelloGitHub())
     collect(refs, datetime.now(timezone.utc).date())
