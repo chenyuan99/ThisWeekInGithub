@@ -31,7 +31,7 @@ jobs:
           path: ~/.cargo/bin/duvet
           key: duvet-linux-0.4-v1
       - if: steps.cache.outputs.cache-hit != 'true'
-        run: cargo install duvet --locked --debug --version '0.4'
+        run: cargo install duvet --locked --debug --version "^0.4.0"
       - run: duvet report
       - uses: actions/upload-artifact@v4
         with:

@@ -33,3 +33,22 @@ node test.cjs
 ```
 
 The DOM tests mock the canvas and modal APIs and check player URLs. Embedded playback depends on the provider and visitor's network.
+
+## Weekly pipeline
+
+All schedules use UTC. Each collector also supports manual dispatch on main.
+
+| Schedule | Local command | Output |
+| --- | --- | --- |
+| Daily 06:23 | `python3 -B scripts/sync_weekly.py` | IT Coffee articles |
+| Daily 06:53 | `python3 -B -m scripts.videos` | Missing video IDs by issue |
+| Saturday 07:13 | `python3 -B -m scripts.sources` | HelloGitHub citations from recent editions |
+| Sunday 07:41 | `python3 -B -m scripts.snapshot` | Dated health metrics for both catalogs |
+
+The video job uses the public YouTube playlist feed or an optional YOUTUBE_API_KEY. Bilibili may block the runner. Check the warnings, verify conflicts against original videos and retain existing IDs. The snapshot needs GH_TOKEN. It preserves existing dates, reuses monthly contributor estimates and fails below 90% availability. Unavailable projects are distinct from projects with zero stars.
+
+Review the proposed diff before merging. Each creator counts once per repository even across multiple issues. Source counts describe coverage, not quality. GitHub combines PR creation and approval in one repository setting. Collectors only propose changes.
+
+Run `python3 -B -m scripts.quality` before submitting. Project entries default to discovered. Set status to verified only with reviewer, reviewedOn (YYYY-MM-DD) and an HTTPS evidence link. A tested entry also needs a testRecord describing the version, environment, procedure and outcome. Reviewers must check the evidence themselves.
+
+CI runs `duvet report` against [the weekly specification](openspec/specs/weekly-pipeline/spec.md). Download pipeline-coverage from the Validate site run to inspect the HTML and JSON reports.
