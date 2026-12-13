@@ -26,6 +26,7 @@ jobs:
         run: |
           python3 -B -m unittest discover -s tests
           python3 -B scripts/sync_weekly.py
+          python3 -B -m scripts.quality
           node build.mjs
           git diff --check -- data/issues.json
       - name: Propose archive changes for review

@@ -14,6 +14,28 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -B -m unittest discover -s tests
+      - run: python3 -B -m scripts.quality
       - run: node build.mjs
       - run: npm install --no-save --package-lock=false --ignore-scripts jsdom@24.1.3
       - run: node test.cjs
+  traceability:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830
+        id: cache
+        with:
+          path: ~/.cargo/bin/duvet
+          key: duvet-linux-0.4-v1
+      - if: steps.cache.outputs.cache-hit != 'true'
+        run: cargo install duvet --locked --debug --version "=0.4.3"
+      - run: duvet report
+      - run: python3 -B -m scripts.check_coverage
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: pipeline-coverage
+          path: .duvet/reports/
+          if-no-files-found: error

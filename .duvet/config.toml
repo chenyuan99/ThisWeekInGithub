@@ -1,0 +1,19 @@
+'$schema' = "https://awslabs.github.io/duvet/config/v0.4.0.json"
+[[source]]
+pattern = "scripts/*.py"
+type = "implementation"
+comment-style = { meta = "#=", content = "##" }
+[[source]]
+pattern = "tests/*.py"
+type = "test"
+comment-style = { meta = "#=", content = "##" }
+[[specification]]
+source = "openspec/specs/weekly-pipeline/spec.md"
+[report.json]
+enabled = true
+path = ".duvet/reports/report.json"
+[report.html]
+enabled = true
+path = ".duvet/reports/report.html"
+[report.snapshot]
+enabled = false

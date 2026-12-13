@@ -20,6 +20,7 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -B -m scripts.sources
+      - run: python3 -B -m scripts.quality
       - run: node build.mjs
       - run: bash scripts/propose.sh hellogithub 'Review HelloGitHub project references' data/hellogithub
         env:

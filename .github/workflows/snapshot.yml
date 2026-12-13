@@ -22,4 +22,5 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -B -m scripts.snapshot
+      - run: python3 -B -m scripts.quality
       - run: bash scripts/propose.sh health "Record repository health for $(date -u +%F)" data/snapshots
