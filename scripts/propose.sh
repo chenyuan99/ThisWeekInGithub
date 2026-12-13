@@ -10,7 +10,7 @@ if git diff --cached --quiet; then
   echo "No changes for $topic." >> "$GITHUB_STEP_SUMMARY"
   exit 0
 fi
-branch="automation/$topic-$(git write-tree)"
+branch="automation/$topic-$(git diff --cached --binary -- "$@" | git hash-object --stdin)"
 gh auth setup-git
 if ! git ls-remote --exit-code origin "refs/heads/$branch" >/dev/null; then
   git config user.name 'github-actions[bot]'
