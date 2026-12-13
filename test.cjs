@@ -74,7 +74,7 @@ $("#language").click();
 page("archive");
 openIssue(141);
 assert.match($("iframe").src, /bilibili/);
-openIssue(videos.find(v=>v.youtube&&!v.bilibili).number);
+openIssue(videos.find((v) => v.youtube && !v.bilibili).number);
 assert.match($("iframe").src, /youtube/);
 $("#filter").value = "paper-orchestra";
 $("#filter").oninput();
@@ -83,7 +83,11 @@ assert.match($("h2").textContent, /往期/);
 $("#search").click();
 $("#query").value = "AutoClip";
 $("#query").oninput();
-assert.equal($(".hit").href, "https://github.com/zhouxiaoka/autoclip");
+assert.equal($(".hit a").href, "https://github.com/zhouxiaoka/autoclip");
+$("#query").value = "stablyai/orca";
+$("#query").oninput();
+assert.match($(".hit .refs").textContent, /HelloGitHub/);
+assert.match($(".hit .refs").textContent, /IT咖啡馆/);
 w.close();
 console.log(
   "Passed homepage, bookmarks, layout, archive, video URLs, translation and search",

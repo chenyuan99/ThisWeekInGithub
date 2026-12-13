@@ -1,0 +1,26 @@
+name: Import HelloGitHub editions
+on:
+  schedule:
+    - cron: '13 7 * * 6'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/sources.py']
+permissions:
+  contents: write
+  pull-requests: write
+concurrency: hellogithub
+jobs:
+  editions:
+    if: github.ref == 'refs/heads/main' && !github.event.repository.fork
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - run: python3 -B -m scripts.sources
+      - run: node build.mjs
+      - run: bash scripts/propose.sh hellogithub 'Review HelloGitHub project references' data/hellogithub
+        env:
+          GH_TOKEN: ${{ github.token }}
