@@ -8,12 +8,14 @@ const { window: w } = new JSDOM(fs.readFileSync("public/index.html", "utf8"), {
 const $ = (s) => w.document.querySelector(s);
 const count = (s) => w.document.querySelectorAll(s).length;
 w.scrollTo = () => {};
-w.HTMLCanvasElement.prototype.getContext = () => ({ fillRect() {} });
+const motion = new w.EventTarget();
+motion.matches = true;
+w.matchMedia = () => motion;
 w.HTMLDialogElement.prototype.showModal = function () {
   this.open = true;
 };
 w.eval(
-  ["art", "catalog", "app"]
+  ["catalog", "app"]
     .map((file) => fs.readFileSync("public/" + file + ".js", "utf8"))
     .join("\n"),
 );
@@ -21,6 +23,15 @@ const videos = require("./data/videos.json"),
   issues = require("./data/issues.json");
 const total = new Set([...videos, ...issues].map((e) => e.number)).size;
 assert.equal(count("article"), issues[0].projects.length);
+const cat = $(".mascot img");
+assert.equal(cat.getAttribute("src"), "cat.png");
+motion.matches = false;
+motion.dispatchEvent(new w.Event("change"));
+assert.equal(cat.getAttribute("src"), "cat.gif");
+$(".mascot").click();
+assert.equal(cat.getAttribute("src"), "cat.png");
+$(".mascot").click();
+assert.equal(cat.getAttribute("src"), "cat.gif");
 $(".save").click();
 assert.equal(JSON.parse(w.localStorage.picks)[0], issues[0].projects[0]);
 $(".switch button:last-child").click();

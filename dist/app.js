@@ -12,9 +12,30 @@ const displayName = (p) => p.name || p.path.split("/")[1];
 const hasVideo = (e) => !!(e.youtube || e.bilibili);
 const $ = (s) => document.querySelector(s),
   main = $("main"),
-  art = $("canvas"),
   dialog = $("dialog"),
   body = $("#body");
+const art = document.createElement("button");
+art.innerHTML = '<img width="176" height="97" alt=""><span aria-hidden="true"></span>';
+const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+let paused = motion.matches;
+function updateCat() {
+  const label = paused
+    ? t("Play pixel cat animation", "播放像素猫动画")
+    : t("Pause pixel cat animation", "暂停像素猫动画");
+  art.className = paused ? "mascot paused" : "mascot";
+  art.title = label;
+  art.setAttribute("aria-label", label);
+  art.firstChild.src = paused ? "cat.png" : "cat.gif";
+  art.lastChild.textContent = paused ? "▶" : "Ⅱ";
+}
+art.onclick = () => {
+  paused = !paused;
+  updateCat();
+};
+motion.addEventListener("change", () => {
+  paused = motion.matches;
+  updateCat();
+});
 let zh = false,
   list = false,
   saved = new Set(),
@@ -171,7 +192,7 @@ function render() {
  <div class="grid ${list ? "list" : ""}">${items.map(card).join("") || `<a href="#week">${t("Bookmark a project from this week →", "去本周精选收藏项目 →")}</a>`}</div>`;
   if (week) {
     $(".hero").append(art);
-    art.hidden = false;
+    updateCat();
   }
   document.querySelectorAll(".switch button").forEach(
     (b, i) =>

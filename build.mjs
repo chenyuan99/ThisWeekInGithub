@@ -116,7 +116,7 @@ const projects = [...paths.values()].map((path) => ({
 }));
 assert(issues.length && projects.length);
 mkdirSync("public", { recursive: true });
-for (const file of ["index.html", "art.js", "app.js", "style.css"])
+for (const file of ["index.html", "cat.gif", "cat.png", "app.js", "style.css"])
   copyFileSync("dist/" + file, "public/" + file);
 writeFileSync(
   "public/catalog.js",
