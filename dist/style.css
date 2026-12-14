@@ -177,9 +177,25 @@ h1 span {
   font: 14px var(--mono);
   color: #686861;
 }
-canvas {
+.mascot img {
+  display: block;
+  height: auto;
   width: 100%;
   image-rendering: pixelated;
+}
+.mascot {
+  position: relative;
+  width: 100%;
+}
+.mascot span {
+  position: absolute;
+  right: 0;
+  top: 0;
+  opacity: 0;
+  font: bold 14px var(--mono);
+}
+.mascot:is(:hover, :focus-visible, .paused) span {
+  opacity: 1;
 }
 .heading {
   margin: 35px 0 23px;
@@ -416,7 +432,7 @@ input {
   .hero p {
     margin-bottom: 19px;
   }
-  canvas {
+  .mascot {
     width: min(85%, 335px);
     margin-top: 14px;
   }
