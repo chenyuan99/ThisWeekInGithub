@@ -1,5 +1,18 @@
 [
   {
+    "number": 142,
+    "date": "2026-12-19",
+    "title": "桌面语音控制、安全评估、精简代码、上下文管理与 Rust 游戏",
+    "projects": [
+      "walidboulanouar/freefall",
+      "BitterSecurity/Decepticon",
+      "DietrichGebert/ponytail",
+      "mksglu/context-mode",
+      "horizon-rust/horizon"
+    ],
+    "source": "https://itcoffee66.github.io/githubweekly/142.html"
+  },
+  {
     "number": 141,
     "date": "2026-12-12",
     "title": "FreeHand、视频切片、远程桌面与生成式界面",
