@@ -23,6 +23,10 @@ const videos = require("./data/videos.json"),
   issues = require("./data/issues.json");
 const total = new Set([...videos, ...issues].map((e) => e.number)).size;
 assert.equal(count("article"), issues[0].projects.length);
+for (const img of w.document.querySelectorAll("article .logo img")) {
+  assert.ok(fs.existsSync("public/" + img.getAttribute("src")));
+  assert.equal(img.alt, "");
+}
 const cat = $(".mascot img");
 assert.equal(cat.getAttribute("src"), "cat.png");
 motion.matches = false;

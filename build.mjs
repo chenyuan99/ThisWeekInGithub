@@ -116,6 +116,12 @@ const projects = [...paths.values()].map((path) => ({
 }));
 assert(issues.length && projects.length);
 mkdirSync("public", { recursive: true });
+for (const { icon } of Object.values(metadata)) {
+  if (icon === undefined) continue;
+  assert(typeof icon === "string" && /^[a-z0-9-]+[.](png|svg)$/.test(icon));
+  mkdirSync("public/icons", { recursive: true });
+  copyFileSync("dist/icons/" + icon, "public/icons/" + icon);
+}
 for (const file of ["index.html", "cat.gif", "cat.png", "app.js", "style.css"])
   copyFileSync("dist/" + file, "public/" + file);
 writeFileSync(

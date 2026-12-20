@@ -251,6 +251,11 @@ article,
   place-items: center;
   border-radius: 11px;
 }
+.logo img {
+  display: block;
+  object-fit: contain;
+  border-radius: inherit;
+}
 .logo svg {
   width: 31px;
   height: 31px;
