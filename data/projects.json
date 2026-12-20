@@ -1,4 +1,69 @@
 {
+  "walidboulanouar/freefall": {
+    "name": "Freefall",
+    "category": [
+      "Desktop automation",
+      "桌面自动化"
+    ],
+    "description": [
+      "Describe a task aloud and Freefall uses what’s on your screen to click and type across apps.",
+      "说出要做的事，Freefall 会根据屏幕内容在不同应用中点击和输入。"
+    ],
+    "color": "#e0edfa",
+    "logo": "<path fill=\"#21211f\" fill-rule=\"evenodd\" d=\"M2 10h3v4H2zm5-5h3v14H7zm5-3h3v20h-3zm5 5h3v10h-3zm5 4h2v2h-2z\"/>"
+  },
+  "BitterSecurity/Decepticon": {
+    "name": "Decepticon",
+    "category": [
+      "Security testing",
+      "安全测试"
+    ],
+    "description": [
+      "A terminal tool that coordinates multiple AI agents during authorized security assessments.",
+      "在终端中协调多个 AI 智能体，协作完成经授权的安全评估。"
+    ],
+    "color": "#fce0d6",
+    "logo": "<path fill=\"#21211f\" fill-rule=\"evenodd\" d=\"M12 1l10 4v7q-1 7-10 11Q3 19 2 12V5zm0 4v14q6-3 6-8V8z\"/>"
+  },
+  "DietrichGebert/ponytail": {
+    "name": "Ponytail",
+    "category": [
+      "Coding skills",
+      "编程技能"
+    ],
+    "description": [
+      "A skill that prompts coding agents to look for existing solutions before writing new code.",
+      "让编程智能体先检查项目里有哪些现成方案，再决定需要写多少新代码。"
+    ],
+    "color": "#f6ebc7",
+    "logo": "<path fill=\"#21211f\" fill-rule=\"evenodd\" d=\"M9 4L1 12l8 8 2-2-6-6 6-6zm6 0-2 2 6 6-6 6 2 2 8-8z\"/>"
+  },
+  "mksglu/context-mode": {
+    "name": "Context Mode",
+    "category": [
+      "Developer tools",
+      "开发工具"
+    ],
+    "description": [
+      "Search long logs and tool results locally so only relevant excerpts enter the coding agent’s context.",
+      "在本地检索长日志和工具输出，只把相关片段放进编程智能体的上下文。"
+    ],
+    "color": "#e0efdc",
+    "logo": "<path fill=\"#21211f\" fill-rule=\"evenodd\" d=\"M2 3h20v3H2zm0 5h13v3H2zm0 5h8v3H2zm0 5h8v3H2zm14-6a4 4 0 1 0 2.1 7.4l3.5 3.5 1.5-1.5-3.5-3.5A4 4 0 0 0 16 12zm0 2a2 2 0 1 1 0 4 2 2 0 1 1 0-4\"/>"
+  },
+  "horizon-rust/horizon": {
+    "name": "Horizon",
+    "category": [
+      "Gaming",
+      "游戏"
+    ],
+    "description": [
+      "A Rust rewrite of Minecraft that works with existing worlds and servers. Requires Minecraft Java Edition.",
+      "用 Rust 重写的《我的世界》，可使用已有存档和服务器，需要拥有 Java 版游戏。"
+    ],
+    "color": "#e9e3fa",
+    "logo": "<path fill=\"#21211f\" fill-rule=\"evenodd\" d=\"M12 1l10 5.5-10 5.4L2 6.5zM2 9l9 5v9l-9-5zm11 5 9-5v9l-9 5z\"/>"
+  },
   "microsoft/FreeHand": {
     "name": "FreeHand",
     "category": [

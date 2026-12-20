@@ -71,6 +71,11 @@ const openIssue = (n) => {
   assert.equal(count(".episode"), 1);
   $(".episode").click();
 };
+openIssue(142);
+assert.match($("iframe").src, /xmRKlzMYS_w/);
+assert.equal(count(".repo"), 5);
+$('[data-platform="Bilibili"]').click();
+assert.match($("iframe").src, /BV1WiUvzLE1o/);
 openIssue(141);
 assert.match($("iframe").src, /_NIE5FS_tF8/);
 $('[data-platform="Bilibili"]').click();
