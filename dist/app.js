@@ -70,7 +70,7 @@ function card(p) {
   const name = displayName(p);
   const [en, cn] = p.category || ["Open source", "开源项目"];
   const [desc, translation] = p.description || ["", ""];
-  return `<article><div class="row"><div class="logo" style="background:${color}">${logo ? `<svg viewBox="0 0 24 24">${logo}</svg>` : name.slice(0, 2).toUpperCase()}</div>
+  return `<article><div class="row"><div class="logo" style="background:${color}">${p.icon ? `<img src="icons/${p.icon}" width="48" height="48" alt="">` : logo ? `<svg viewBox="0 0 24 24">${logo}</svg>` : name.slice(0, 2).toUpperCase()}</div>
  <button class="save" data-save="${path}" aria-label="${t("Save", "收藏")} ${name}" aria-pressed="${saved.has(path)}">${icon("M5 4Q5 3 6 3H18Q19 3 19 4V21L12 16 5 21Z")}</button></div>
  <div><h3><a href="https://github.com/${path}" target="_blank" rel="noopener">${name}</a></h3><span class="owner">${path}</span></div>
  <p>${t(desc, translation)}</p><div class="links"><span class="tag">${t(en, cn)}</span><a href="https://github.com/${path}" target="_blank" rel="noopener">GitHub ↗</a></div><div class="refs">${references(p)}</div></article>`;
