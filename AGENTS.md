@@ -32,7 +32,7 @@ Review the new data/icons.json entries and local dist/icons/auto-*.png images to
 Run from the repository root with Python 3.11+ and Node 20+.
 
 ```sh
-python3 -m pip install --only-binary=:all: 'Pillow>=12.2,<14'
+python3 -m pip install --only-binary=Pillow 'Pillow>=12.2,<14'
 python3 -B -m unittest discover -s tests
 python3 -B -m scripts.quality
 node build.mjs

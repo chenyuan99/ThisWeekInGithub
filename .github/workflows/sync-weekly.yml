@@ -23,7 +23,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Install PNG decoder
-        run: python3 -m pip install --only-binary=:all: 'Pillow>=12.2,<14'
+        run: python3 -m pip install --only-binary=Pillow 'Pillow>=12.2,<14'
       - name: Import and validate
         run: |
           python3 -B -m unittest discover -s tests

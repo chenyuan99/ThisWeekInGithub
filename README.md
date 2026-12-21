@@ -28,7 +28,7 @@ Saturday imports also propose local PNG icons for new and latest issue projects.
 ## Test
 
 ```sh
-python3 -m pip install --only-binary=:all: 'Pillow>=12.2,<14'
+python3 -m pip install --only-binary=Pillow 'Pillow>=12.2,<14'
 python3 -B -m unittest discover -s tests
 node build.mjs
 npm install --no-save --package-lock=false jsdom@24
