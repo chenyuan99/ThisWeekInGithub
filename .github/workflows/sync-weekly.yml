@@ -22,10 +22,13 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
+      - name: Install PNG decoder
+        run: python3 -m pip install --only-binary=Pillow 'Pillow>=12.2,<14'
       - name: Import and validate
         run: |
           python3 -B -m unittest discover -s tests
           python3 -B scripts/sync_weekly.py
+          python3 -B -m scripts.icons
           python3 -B -m scripts.quality
           node build.mjs
           git diff --check -- data/issues.json
@@ -34,11 +37,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          file=data/issues.json
-          if git diff --quiet -- "$file"; then
-            echo 'Archive is current.' >> "$GITHUB_STEP_SUMMARY"
-            exit 0
-          fi
           # Never overwrite a reviewer's commits. Wait for any pending import.
           pending=$(gh pr list --base main --state open --limit 100 --json headRefName,url,isCrossRepository \
             --jq '.[] | select(.isCrossRepository == false and (.headRefName | startswith("automation/itcoffee-"))) | .url')
@@ -46,19 +44,4 @@ jobs:
             echo "Review the existing import before the next sync: $pending" >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
-          branch="automation/itcoffee-$(git hash-object "$file")"
-          gh auth setup-git
-          if ! git ls-remote --exit-code origin "refs/heads/$branch" >/dev/null; then
-            git config user.name 'github-actions[bot]'
-            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git switch -c "$branch"
-            git add -- "$file"
-            git commit -m 'Refresh IT Coffee issue archive'
-            git push origin "HEAD:refs/heads/$branch"
-          fi
-          url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/main...$branch?expand=1"
-          echo "[Review the archive changes]($url)" >> "$GITHUB_STEP_SUMMARY"
-          if ! gh pr create --base main --head "$branch" --title 'Refresh IT Coffee issue archive' \
-            --body 'Imported from https://itcoffee66.github.io/githubweekly/feed.xml. Check project selections, dates and titles before merging. Video links are maintained separately.'; then
-            echo "::warning::Automatic PR creation failed. Open the comparison link in the run summary."
-          fi
+          bash scripts/propose.sh itcoffee 'Review IT Coffee archive and project icons' data/issues.json data/icons.json dist/icons

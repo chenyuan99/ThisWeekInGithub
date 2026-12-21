@@ -13,6 +13,12 @@
 - Check upstream usage guidance and inspect the artwork at 48 px. Keep aspect ratios and original colors. Store small reviewed assets in dist/icons and set the project’s icon field to the filename. Use PNG or a reviewed, self-contained SVG loaded as an image. Never paste upstream markup into the inline logo field or hotlink third-party images.
 - Record upstream permalinks and any processing below. Keep icon files and metadata in the same change. Do not edit generated public files.
 
+### Weekly discovery
+
+The Saturday archive job runs `python3 -B -m scripts.icons` after article sync. It compares the working archive to HEAD and checks newly imported issues plus the newest issue, including manual entries. Existing icons and logos win. The collector searches public GitHub trees for named PNG icons and favicons. It skips unsuitable images, lists SVG candidates for manual inspection and makes no requests to external homepages.
+
+Review the new data/icons.json entries and local dist/icons/auto-*.png images together. Each source is pinned to a commit. Verify identity and usage guidance, inspect the preview at 48 px and remove false positives with their unreferenced files. To prevent retries for a rejected candidate, supply a curated logo or icon. The site still builds offline and uses initials for missing artwork.
+
 ### Issue 142 artwork
 
 - [Freefall](https://github.com/walidboulanouar/freefall/blob/67d375713405aab12cea4bc5eadab121d822af71/docs/favicon.svg) — site favicon
@@ -26,6 +32,7 @@
 Run from the repository root with Python 3.11+ and Node 20+.
 
 ```sh
+python3 -m pip install --only-binary=Pillow 'Pillow>=12.2,<14'
 python3 -B -m unittest discover -s tests
 python3 -B -m scripts.quality
 node build.mjs

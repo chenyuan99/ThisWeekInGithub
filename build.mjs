@@ -109,14 +109,27 @@ for (const file of readdirSync("data/hellogithub")
   );
   cite("hellogithub", issue);
 }
-const projects = [...paths.values()].map((path) => ({
-  path,
-  ...metadata[path],
-  citations: citations.get(path.toLowerCase()),
-}));
+const discovered = data("icons");
+for (const [repo, entry] of Object.entries(discovered)) {
+  assert(paths.has(repo) && /^auto-[a-f0-9]{24}\.png$/.test(entry.icon));
+  assert(entry.source.startsWith("https://github.com/" + repo + "/blob/"));
+  assert(/\/blob\/[a-f0-9]{40}\/[a-z0-9_./-]+\.png$/i.test(entry.source));
+}
+const curated = new Map(Object.entries(metadata).map(([p, m]) => [p.toLowerCase(), m]));
+const projects = [...paths.values()].map((path) => {
+  const key = path.toLowerCase();
+  const details = curated.get(key);
+  const fallback = details?.icon || details?.logo ? undefined : discovered[key]?.icon;
+  return {
+    path,
+    ...(fallback && { icon: fallback }),
+    ...details,
+    citations: citations.get(key),
+  };
+});
 assert(issues.length && projects.length);
 mkdirSync("public", { recursive: true });
-for (const { icon } of Object.values(metadata)) {
+for (const { icon } of projects) {
   if (icon === undefined) continue;
   assert(typeof icon === "string" && /^[a-z0-9-]+[.](png|svg)$/.test(icon));
   mkdirSync("public/icons", { recursive: true });
