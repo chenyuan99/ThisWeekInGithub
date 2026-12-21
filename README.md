@@ -23,9 +23,12 @@ The **Import IT Coffee issues** workflow checks the [Atom feed](https://itcoffee
 
 A changed catalog is proposed on an automation branch for review. If the GitHub Actions token cannot create PRs, follow the compare link in the run summary. Review project links, publication date and bilingual details before merging. The workflow does not merge content automatically.
 
+Saturday imports also propose local PNG icons for new and latest issue projects. See [the review guide](AGENTS.md#weekly-discovery) for sources, fallbacks and manual overrides.
+
 ## Test
 
 ```sh
+python3 -m pip install --only-binary=:all: 'Pillow>=12.2,<14'
 python3 -B -m unittest discover -s tests
 node build.mjs
 npm install --no-save --package-lock=false jsdom@24

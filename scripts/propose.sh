@@ -23,7 +23,11 @@ url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/main...$branch?expand=1"
 echo "[Review $topic]($url)" >> "$GITHUB_STEP_SUMMARY"
 pending=$(gh pr list --base main --head "$branch" --json url --jq '.[0].url')
 if [[ -z $pending ]]; then
+  body='Automated proposal. Review source attribution, missing records and data changes before merging.'
+  if [[ $topic == itcoffee ]]; then
+    body+=' Check the new images at 48px in the preview against the pinned sources in data/icons.json. Confirm branding and usage guidance. Remove unsuitable entries and their unused files before merging.'
+  fi
   gh pr create --head "$branch" --base main --title "$title" \
-    --body 'Automated proposal. Review source attribution, missing records and data changes before merging.' ||
+    --body "$body" ||
     echo '::warning::Open the comparison link in the run summary to submit this PR.'
 fi

@@ -45,3 +45,11 @@ The publisher MUST reject elevated editorial claims without evidence.
 #### Scenario: Unreviewed discovery
 - **WHEN** a project is marked tested without a test record
 - **THEN** validation fails before publication
+
+### Requirement: Icons
+
+Discovery MUST preserve curated artwork and keep missing images optional.
+
+#### Scenario: A weekly project has no suitable icon
+- **WHEN** the repository has only a wide banner or its image is unavailable
+- **THEN** the import continues with the existing artwork or initials
