@@ -3,8 +3,8 @@ import hashlib
 import io
 import json
 import re
-import time
 import subprocess
+import time
 from urllib.request import Request, build_opener
 
 from scripts.catalog import ROOT, canonical, read, save
@@ -126,9 +126,13 @@ def discover(issues, root=ROOT, lookup=find):
     save(manifest, known)
 
 
-if __name__ == "__main__":
-    issues = read(ROOT / "data/issues.json")
-    previous = json.loads(subprocess.check_output(["git", "show", "HEAD:data/issues.json"]))
+def select_issues(issues, previous):
     prior = {row["number"] for row in previous}
     latest = max(row["number"] for row in issues)
-    discover([row for row in issues if row["number"] == latest or row["number"] not in prior])
+    return [row for row in issues if row["number"] == latest or row["number"] not in prior]
+
+
+if __name__ == "__main__":
+    archive = read(ROOT / "data/issues.json")
+    baseline = json.loads(subprocess.check_output(["git", "show", "HEAD:data/issues.json"]))
+    discover(select_issues(archive, baseline))

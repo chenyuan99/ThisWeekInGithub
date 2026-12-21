@@ -2,11 +2,12 @@ import io
 import json
 import tempfile
 import unittest
+from contextlib import redirect_stdout
 from pathlib import Path
 
 from PIL import Image
 from scripts.catalog import read, save
-from scripts.icons import candidates, discover, find, normalize
+from scripts.icons import candidates, discover, find, normalize, select_issues
 
 SHA = "a" * 40
 
@@ -22,6 +23,11 @@ def png(size=(256, 256)):
 
 
 class Icons(unittest.TestCase):
+    def test_only_new_and_latest(self):
+        issues = [{"number": n} for n in (145, 144, 143, 142)]
+        self.assertEqual(select_issues(issues, issues[2:]), issues[:2])
+        self.assertEqual(select_issues(issues, issues), issues[:1])
+
     def test_rank_and_restrict_paths(self):
         tree = [blob("web/favicon.png"), blob("icons/128x128.png"),
                 blob("assets/logo.png"), blob("icon.png", mode="120000"),
@@ -68,7 +74,9 @@ class Icons(unittest.TestCase):
             manifest = root / "data/icons.json"
             save(manifest, {})
             issues = [{"projects": ["org/a", "org/B", "org/unavailable", "org/banner", "Org/C", "org/c"]}]
-            discover(issues, root, lookup)
+            with redirect_stdout(io.StringIO()) as log:
+                discover(issues, root, lookup)
+            self.assertIn("TimeoutError", log.getvalue())
             self.assertEqual(calls, ["org/unavailable", "org/banner", "org/c"])
             saved = read(manifest)
             self.assertEqual(list(saved), ["org/c"])
