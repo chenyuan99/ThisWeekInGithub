@@ -43,6 +43,8 @@ for (const issue of issues) {
   assert(
     source ===
       "https://itcoffee66.github.io/githubweekly/" + number + ".html" ||
+      (video?.youtube &&
+        source === "https://www.youtube.com/watch?v=" + video.youtube) ||
       (video?.bilibili &&
         source === "https://www.bilibili.com/video/" + video.bilibili + "/"),
   );

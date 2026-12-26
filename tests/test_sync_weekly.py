@@ -52,6 +52,13 @@ class FeedTest(unittest.TestCase):
         sync(self.path, {FEED: atom(141, 142)}.__getitem__)
         self.assertEqual(self.path.read_text(), result)
 
+    def test_article_replaces_youtube_citation_only(self):
+        issue = dict(self.issue, source="https://www.youtube.com/watch?v=sc-jtlUkm-8", number=143)
+        self.path.write_text(json.dumps([issue]))
+        sync(self.path, {FEED: atom(143)}.__getitem__)
+        self.assertEqual(json.loads(self.path.read_text(encoding="utf-8")),
+                         [dict(issue, source=f"{SITE}/143.html")])
+
     def test_rss_date(self):
         rss = f"""<rss><channel><item>
           <link>{SITE}/142.html</link><pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
