@@ -2,6 +2,7 @@
   {
     "number": 143,
     "youtube": "sc-jtlUkm-8",
+    "bilibili": "BV11dSgzEEtt",
     "topics": [
       "GNM, Rattle, Cinetic, Anarlog & Argus",
       "3D 人头建模、编程语言、代码动画、离线会议笔记与 Windows 任务管理"
@@ -55,6 +56,7 @@
   {
     "number": 137,
     "youtube": "Qx4mrAfCs08",
+    "bilibili": "BV1Kw456pEwm",
     "topics": [
       "DeepSeek SuperAgent explained",
       "快速看懂 DeepSeek SuperAgent"
@@ -63,6 +65,7 @@
   {
     "number": 136,
     "youtube": "1QpE9zu-MFI",
+    "bilibili": "BV13Txz6wE3o",
     "topics": [
       "Running DeepSeek with limited GPU memory",
       "用内存和 SSD 在小显卡上运行 DeepSeek"
@@ -71,6 +74,7 @@
   {
     "number": 135,
     "youtube": "n8jL89H5d-c",
+    "bilibili": "BV1EVJY6GEA6",
     "topics": [
       "An IDE for artists, AI slides and virtual pets",
       "艺术家的 IDE、AI 幻灯片和虚拟宠物"
@@ -78,7 +82,8 @@
   },
   {
     "number": 134,
-    "youtube": "K_2Lu41SEuw"
+    "youtube": "K_2Lu41SEuw",
+    "bilibili": "BV1Mbp76oESC"
   },
   {
     "number": 133,
@@ -92,7 +97,8 @@
   },
   {
     "number": 131,
-    "youtube": "OzFszgfi5eI"
+    "youtube": "OzFszgfi5eI",
+    "bilibili": "BV152eS69EX4"
   },
   {
     "number": 130,
@@ -101,19 +107,23 @@
   },
   {
     "number": 129,
-    "youtube": "KDz1RpudZ1o"
+    "youtube": "KDz1RpudZ1o",
+    "bilibili": "BV1wW421X7uU"
   },
   {
     "number": 128,
-    "youtube": "rLymrqM9vCI"
+    "youtube": "rLymrqM9vCI",
+    "bilibili": "BV1jz8C6hEz5"
   },
   {
     "number": 127,
-    "youtube": "TY4JQhwEm1s"
+    "youtube": "TY4JQhwEm1s",
+    "bilibili": "BV1xHgg6NEJA"
   },
   {
     "number": 126,
-    "youtube": "yEQfbuFT3B0"
+    "youtube": "yEQfbuFT3B0",
+    "bilibili": "BV1nfuT6EELu"
   },
   {
     "number": 125,
@@ -130,15 +140,18 @@
   },
   {
     "number": 122,
-    "youtube": "1Yw0CEJnnS4"
+    "youtube": "1Yw0CEJnnS4",
+    "bilibili": "BV1DEN46kEBS"
   },
   {
     "number": 121,
-    "youtube": "7PKGa1L2nGw"
+    "youtube": "7PKGa1L2nGw",
+    "bilibili": "BV19SMF67EoZ"
   },
   {
     "number": 120,
-    "youtube": "ENzar8HIf1g"
+    "youtube": "ENzar8HIf1g",
+    "bilibili": "BV1eH7n68EUm"
   },
   {
     "number": 119,
@@ -147,7 +160,8 @@
   },
   {
     "number": 118,
-    "youtube": "6OTbcHwjxFc"
+    "youtube": "6OTbcHwjxFc",
+    "bilibili": "BV1w9J56wEu5"
   },
   {
     "number": 117,
@@ -165,7 +179,8 @@
   },
   {
     "number": 114,
-    "youtube": "7CcdgvKJTzI"
+    "youtube": "7CcdgvKJTzI",
+    "bilibili": "BV1h5L364Ezv"
   },
   {
     "number": 113,
@@ -174,7 +189,8 @@
   },
   {
     "number": 112,
-    "youtube": "I1A0O2TCwlU"
+    "youtube": "I1A0O2TCwlU",
+    "bilibili": "BV13XoDBuE71"
   },
   {
     "number": 111,
@@ -223,7 +239,8 @@
   },
   {
     "number": 102,
-    "youtube": "P2lqzRLomQI"
+    "youtube": "P2lqzRLomQI",
+    "bilibili": "BV1966CBLEKJ"
   },
   {
     "number": 101,
@@ -261,7 +278,8 @@
   },
   {
     "number": 95,
-    "youtube": "mtmhG-fobvY"
+    "youtube": "mtmhG-fobvY",
+    "bilibili": "BV1EVSLBYEJe"
   },
   {
     "number": 94,
@@ -280,11 +298,13 @@
   },
   {
     "number": 91,
-    "youtube": "FMKQHHJyn2k"
+    "youtube": "FMKQHHJyn2k",
+    "bilibili": "BV1CuxczxE3M"
   },
   {
     "number": 90,
-    "youtube": "TeifItj0tDI"
+    "youtube": "TeifItj0tDI",
+    "bilibili": "BV1KvWtziEky"
   },
   {
     "number": 89,
@@ -292,7 +312,8 @@
   },
   {
     "number": 88,
-    "youtube": "nArYA1aergw"
+    "youtube": "nArYA1aergw",
+    "bilibili": "BV155pQz5ECZ"
   },
   {
     "number": 87,
@@ -301,23 +322,28 @@
   },
   {
     "number": 86,
-    "youtube": "oBDgOIw1z1s"
+    "youtube": "oBDgOIw1z1s",
+    "bilibili": "BV12RYTzeEBy"
   },
   {
     "number": 85,
-    "youtube": "6tmCSKDBeWs"
+    "youtube": "6tmCSKDBeWs",
+    "bilibili": "BV1EThqzwEir"
   },
   {
     "number": 84,
-    "youtube": "Nc4t3Hnrjfw"
+    "youtube": "Nc4t3Hnrjfw",
+    "bilibili": "BV1T5eLzZEd9"
   },
   {
     "number": 83,
-    "youtube": "Ck7u7Pc51IU"
+    "youtube": "Ck7u7Pc51IU",
+    "bilibili": "BV1yoYzzpEQc"
   },
   {
     "number": 82,
-    "youtube": "QN0kblcyHZE"
+    "youtube": "QN0kblcyHZE",
+    "bilibili": "BV1MrtszzEEs"
   },
   {
     "number": 81,
@@ -341,7 +367,8 @@
   },
   {
     "number": 77,
-    "youtube": "NioVrC1zYv8"
+    "youtube": "NioVrC1zYv8",
+    "bilibili": "BV1hEK2zEELL"
   },
   {
     "number": 76,
@@ -355,7 +382,8 @@
   },
   {
     "number": 74,
-    "youtube": "LylZhmCFlv4"
+    "youtube": "LylZhmCFlv4",
+    "bilibili": "BV151TUzaEwV"
   },
   {
     "number": 73,
@@ -364,19 +392,23 @@
   },
   {
     "number": 72,
-    "youtube": "L7P2DOSztZE"
+    "youtube": "L7P2DOSztZE",
+    "bilibili": "BV1wuj8z2Esq"
   },
   {
     "number": 71,
-    "youtube": "MUmwpTvOfd4"
+    "youtube": "MUmwpTvOfd4",
+    "bilibili": "BV1gFVfzvEYd"
   },
   {
     "number": 70,
-    "youtube": "jGdlBdPAYl8"
+    "youtube": "jGdlBdPAYl8",
+    "bilibili": "BV1wZLjzkE29"
   },
   {
     "number": 69,
-    "youtube": "OTGShtbX1eU"
+    "youtube": "OTGShtbX1eU",
+    "bilibili": "BV1wK5fzsEYT"
   },
   {
     "number": 68,
@@ -395,31 +427,38 @@
   },
   {
     "number": 65,
-    "youtube": "wk3tZLB3SDQ"
+    "youtube": "wk3tZLB3SDQ",
+    "bilibili": "BV16PQmYTEV6"
   },
   {
     "number": 64,
-    "youtube": "N9ph6HD1bPQ"
+    "youtube": "N9ph6HD1bPQ",
+    "bilibili": "BV1yZRWYXEvh"
   },
   {
     "number": 63,
-    "youtube": "RzWyeJuJJgg"
+    "youtube": "RzWyeJuJJgg",
+    "bilibili": "BV13Y9FYfEN6"
   },
   {
     "number": 62,
-    "youtube": "EE1-H_q1KSs"
+    "youtube": "EE1-H_q1KSs",
+    "bilibili": "BV1JRA2eYEpM"
   },
   {
     "number": 61,
-    "youtube": "d7z7bjlSeYc"
+    "youtube": "d7z7bjlSeYc",
+    "bilibili": "BV1feA3eFEJo"
   },
   {
     "number": 60,
-    "youtube": "tg9RD4yLGG4"
+    "youtube": "tg9RD4yLGG4",
+    "bilibili": "BV1PFN1euE5x"
   },
   {
     "number": 59,
-    "youtube": "4M4K5wDNs2k"
+    "youtube": "4M4K5wDNs2k",
+    "bilibili": "BV1QRfpY6ESY"
   },
   {
     "number": 58,
@@ -428,11 +467,13 @@
   },
   {
     "number": 57,
-    "youtube": "EMf5Y4vaOM8"
+    "youtube": "EMf5Y4vaOM8",
+    "bilibili": "BV18pcNe4EuQ"
   },
   {
     "number": 56,
-    "youtube": "ET_ji6iHyyw"
+    "youtube": "ET_ji6iHyyw",
+    "bilibili": "BV1YdrPYjEZ1"
   },
   {
     "number": 2024,
@@ -440,39 +481,48 @@
   },
   {
     "number": 55,
-    "youtube": "LxAp2v2BIaY"
+    "youtube": "LxAp2v2BIaY",
+    "bilibili": "BV1986bYjEmd"
   },
   {
     "number": 54,
-    "youtube": "lhZ9srdYD6k"
+    "youtube": "lhZ9srdYD6k",
+    "bilibili": "BV1rCkvYUEd8"
   },
   {
     "number": 53,
-    "youtube": "eGIh0E4FDLY"
+    "youtube": "eGIh0E4FDLY",
+    "bilibili": "BV1XYq9Y6E4y"
   },
   {
     "number": 52,
-    "youtube": "eDnH3cxWr3o"
+    "youtube": "eDnH3cxWr3o",
+    "bilibili": "BV1wvqnYcEFx"
   },
   {
     "number": 51,
-    "youtube": "tAz-8ku7MsU"
+    "youtube": "tAz-8ku7MsU",
+    "bilibili": "BV1dYz4YkE1L"
   },
   {
     "number": 50,
-    "youtube": "YkXUV2B7WUQ"
+    "youtube": "YkXUV2B7WUQ",
+    "bilibili": "BV1TJBsYDEeg"
   },
   {
     "number": 49,
-    "youtube": "TrPwZaphgOU"
+    "youtube": "TrPwZaphgOU",
+    "bilibili": "BV18wUzYREdE"
   },
   {
     "number": 48,
-    "youtube": "btdtHAUc-tc"
+    "youtube": "btdtHAUc-tc",
+    "bilibili": "BV1memiYGEJL"
   },
   {
     "number": 47,
-    "youtube": "DZrlDPH-jsQ"
+    "youtube": "DZrlDPH-jsQ",
+    "bilibili": "BV14jSBYnEqk"
   },
   {
     "number": 46,
@@ -481,39 +531,48 @@
   },
   {
     "number": 45,
-    "youtube": "-M4Kt9DoJUM"
+    "youtube": "-M4Kt9DoJUM",
+    "bilibili": "BV1ZYytYFEDb"
   },
   {
     "number": 44,
-    "youtube": "uBq5i4NSoS4"
+    "youtube": "uBq5i4NSoS4",
+    "bilibili": "BV1GF2BYnEL9"
   },
   {
     "number": 43,
-    "youtube": "h7bRlK7-DMY"
+    "youtube": "h7bRlK7-DMY",
+    "bilibili": "BV1sn1oYREb9"
   },
   {
     "number": 42,
-    "youtube": "Kq88gZUm3v4"
+    "youtube": "Kq88gZUm3v4",
+    "bilibili": "BV1vFxkePEJ6"
   },
   {
     "number": 4,
-    "youtube": "LQUxCX2KKSs"
+    "youtube": "LQUxCX2KKSs",
+    "bilibili": "BV11t4y1Z7XR"
   },
   {
     "number": 41,
-    "youtube": "KK7JodGu5gs"
+    "youtube": "KK7JodGu5gs",
+    "bilibili": "BV1h9tmeJEhY"
   },
   {
     "number": 40,
-    "youtube": "MYLoT-EXKxo"
+    "youtube": "MYLoT-EXKxo",
+    "bilibili": "BV1kA4feFEB7"
   },
   {
     "number": 39,
-    "youtube": "Y6cfdIo4GEQ"
+    "youtube": "Y6cfdIo4GEQ",
+    "bilibili": "BV1yFpeenEg9"
   },
   {
     "number": 38,
-    "youtube": "5q5Xi-lbTT4"
+    "youtube": "5q5Xi-lbTT4",
+    "bilibili": "BV1ddHAemEPf"
   },
   {
     "number": 37,
@@ -522,15 +581,18 @@
   },
   {
     "number": 36,
-    "youtube": "1k-vsq048Ug"
+    "youtube": "1k-vsq048Ug",
+    "bilibili": "BV17x4y1s73x"
   },
   {
     "number": 35,
-    "youtube": "6Z1TfY5ixQI"
+    "youtube": "6Z1TfY5ixQI",
+    "bilibili": "BV1fy411i7sj"
   },
   {
     "number": 34,
-    "youtube": "SlFOeKksWYg"
+    "youtube": "SlFOeKksWYg",
+    "bilibili": "BV1By411i7QJ"
   },
   {
     "number": 33,
@@ -539,70 +601,213 @@
   },
   {
     "number": 32,
-    "youtube": "US6k7BKG6O4"
+    "youtube": "US6k7BKG6O4",
+    "bilibili": "BV1Ry411i78n"
   },
   {
     "number": 31,
-    "youtube": "DYpheAFsZr8"
+    "youtube": "DYpheAFsZr8",
+    "bilibili": "BV1nM4m1271z"
   },
   {
     "number": 3,
-    "youtube": "eKKyO3r8m2k"
+    "youtube": "eKKyO3r8m2k",
+    "bilibili": "BV1cp4y1R74y"
   },
   {
     "number": 30,
-    "youtube": "FggtJgKoIYg"
+    "youtube": "FggtJgKoIYg",
+    "bilibili": "BV1Qz421z7GY"
   },
   {
     "number": 29,
-    "youtube": "DrbSC84opa8"
+    "youtube": "DrbSC84opa8",
+    "bilibili": "BV1sS411A7e8"
   },
   {
     "number": 28,
-    "youtube": "do0FlKamnjE"
+    "youtube": "do0FlKamnjE",
+    "bilibili": "BV1GM4m1m7Mh"
   },
   {
     "number": 27,
-    "youtube": "Dm6nICXTbeI"
+    "youtube": "Dm6nICXTbeI",
+    "bilibili": "BV1q1421r7wB"
   },
   {
     "number": 26,
-    "youtube": "1lDShEqrVTA"
+    "youtube": "1lDShEqrVTA",
+    "bilibili": "BV12z421h7mV"
   },
   {
     "number": 25,
-    "youtube": "-_O7ZM7JXuM"
+    "youtube": "-_O7ZM7JXuM",
+    "bilibili": "BV1ky411b7sq"
   },
   {
     "number": 24,
-    "youtube": "Dzunb_wETZ8"
+    "youtube": "Dzunb_wETZ8",
+    "bilibili": "BV17n4y1R7hS"
   },
   {
     "number": 2,
-    "youtube": "bWrwj_5ojOE"
+    "youtube": "bWrwj_5ojOE",
+    "bilibili": "BV1s94y1w76s"
   },
   {
     "number": 23,
-    "youtube": "EoCuFCx3e_A"
+    "youtube": "EoCuFCx3e_A",
+    "bilibili": "BV1Cw4m1D7GA"
   },
   {
     "number": 22,
-    "youtube": "w6Ytka1DzX4"
+    "youtube": "w6Ytka1DzX4",
+    "bilibili": "BV1Qz421276g"
   },
   {
     "number": 21,
-    "youtube": "eBXnZIc7Qn8"
+    "youtube": "eBXnZIc7Qn8",
+    "bilibili": "BV1kJ4m1K725"
   },
   {
     "number": 1,
-    "youtube": "NqH_t_Rb1Bk"
+    "youtube": "NqH_t_Rb1Bk",
+    "bilibili": "BV1cb4y1L71f"
   },
   {
     "number": 20,
-    "youtube": "7qsGrBPO8DI"
+    "youtube": "7qsGrBPO8DI",
+    "bilibili": "BV1Zs421N7P9"
   },
   {
     "number": 19,
-    "youtube": "4RzqzPSzkI0"
+    "youtube": "4RzqzPSzkI0",
+    "bilibili": "BV1Pm421x7AV"
+  },
+  {
+    "number": 18,
+    "bilibili": "BV1jT421U7XN",
+    "date": "2024-04-14",
+    "topics": [
+      "Plandex, SWE-agent and a computer science study guide",
+      "Plandex、SWE-agent 与计算机科学自学指南"
+    ]
+  },
+  {
+    "number": 17,
+    "bilibili": "BV1xJ4m157Ni",
+    "date": "2024-04-06",
+    "topics": [
+      "Valkey, automated video creation and VoiceCraft",
+      "Valkey、自动生成视频与 VoiceCraft 语音合成"
+    ]
+  },
+  {
+    "number": 16,
+    "bilibili": "BV1RH4y1H7pZ",
+    "date": "2024-03-31",
+    "topics": [
+      "Devika, OpenDevin and Microsoft’s Garnet cache",
+      "编程助手 Devika、OpenDevin 与微软的 Garnet 缓存"
+    ]
+  },
+  {
+    "number": 15,
+    "bilibili": "BV19j421R73u",
+    "date": "2024-03-24",
+    "topics": [
+      "Grok-1, Open-Sora and a FastAPI full-stack template",
+      "Grok-1、Open-Sora 与 FastAPI 全栈模板"
+    ]
+  },
+  {
+    "number": 14,
+    "bilibili": "BV1dx421C74N",
+    "date": "2024-03-17",
+    "topics": [
+      "Gleam, the Puter web desktop and Bruno’s API client",
+      "Gleam 语言、Puter 网页桌面与 Bruno API 客户端"
+    ]
+  },
+  {
+    "number": 13,
+    "bilibili": "BV14t421L7F1",
+    "date": "2024-03-09",
+    "topics": [
+      "Pingora, screenshots to code and Ryujinx",
+      "Pingora、截图转代码与 Ryujinx 模拟器"
+    ]
+  },
+  {
+    "number": 12,
+    "bilibili": "BV162421K7JV",
+    "date": "2024-03-03",
+    "topics": [
+      "Gemma.cpp, local models with Ollama and Web-Check",
+      "Gemma.cpp、Ollama 本地模型与 Web-Check 网站检测"
+    ]
+  },
+  {
+    "number": 11,
+    "bilibili": "BV131421f7XJ",
+    "date": "2024-02-24",
+    "topics": [
+      "GitButler, Sherlock and CUDA on AMD GPUs",
+      "GitButler、Sherlock 与在 AMD 显卡上运行 CUDA"
+    ]
+  },
+  {
+    "number": 10,
+    "bilibili": "BV1Lj421X7iZ",
+    "date": "2024-02-17",
+    "topics": [
+      "GitHub highlights, Feb 11–17, 2024",
+      "2024 年 2 月 11 日至 17 日的 GitHub 热点"
+    ]
+  },
+  {
+    "number": 9,
+    "bilibili": "BV1Nu4m1N7E9",
+    "date": "2024-02-11",
+    "topics": [
+      "Fabric, a CPU built in Excel and Memos",
+      "Fabric、用 Excel 搭建的 CPU 与 Memos 笔记"
+    ]
+  },
+  {
+    "number": 8,
+    "bilibili": "BV1uZ421z7Bt",
+    "date": "2024-02-03",
+    "topics": [
+      "GitHub highlights, Jan 28–Feb 3, 2024",
+      "2024 年 1 月 28 日至 2 月 3 日的 GitHub 热点"
+    ]
+  },
+  {
+    "number": 7,
+    "bilibili": "BV1pc411v7z8",
+    "date": "2024-01-27",
+    "topics": [
+      "GitHub highlights, Jan 21–27, 2024",
+      "2024 年 1 月 21 日至 27 日的 GitHub 热点"
+    ]
+  },
+  {
+    "number": 6,
+    "bilibili": "BV1WK4y1B72S",
+    "date": "2024-01-20",
+    "topics": [
+      "GitHub highlights, Jan 14–20, 2024",
+      "2024 年 1 月 14 日至 20 日的 GitHub 热点"
+    ]
+  },
+  {
+    "number": 5,
+    "bilibili": "BV1A5411q7h1",
+    "date": "2024-01-13",
+    "topics": [
+      "New GitHub projects, Jan 7–13, 2024",
+      "2024 年 1 月 7 日至 13 日的 GitHub 新项目"
+    ]
   }
 ]
