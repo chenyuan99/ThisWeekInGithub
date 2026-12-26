@@ -15,7 +15,7 @@ Visit http://localhost:8080. Source assets live in dist. The generated public di
 
 ## Update the archive
 
-- data/issues.json records issue number, Shanghai publication date, editorial topic, GitHub paths and original source. The initial backfill covers issues 96–141. Sources for 140 and 141 are the creator's Bilibili videos pending publication of their articles.
+- data/issues.json records issue number, Shanghai publication date, editorial topic, GitHub paths and original source. When the article is late, use the creator's [YouTube channel feed](https://www.youtube.com/feeds/videos.xml?channel_id=UCXLV-KfDQAFUJ_as9H1Lfbw) or Bilibili upload to verify the episode and cite the video matching data/videos.json. The next article sync replaces that citation when the article appears.
 - data/videos.json records actual YouTube and Bilibili IDs by issue number. Use the creator's official uploads and check issue numbers before adding an ID. A missing platform falls back to the other. Annual recaps are identified by 2024 and 2025. English defaults to YouTube, Chinese to Bilibili when available.
 - data/projects.json provides optional bilingual editorial descriptions and artwork keyed by owner/repo. The build derives the full repository index from issue references, ignoring case. Articles without videos remain readable. The newest issue with project references becomes the homepage.
 

@@ -1,1 +1,6 @@
-{}
+{
+  "fastrepl/anarlog": {
+    "icon": "auto-4add3e2260bd097db4f18fb4.png",
+    "source": "https://github.com/fastrepl/anarlog/blob/5ee4d9c3aa5f2ad2f400205c39d871af3a092851/agent-plugins/anarlog/assets/icon.png"
+  }
+}

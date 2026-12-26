@@ -1,5 +1,18 @@
 [
   {
+    "number": 143,
+    "date": "2026-12-26",
+    "title": "3D 人头建模、编程语言、代码动画、离线会议笔记与 Windows 任务管理",
+    "projects": [
+      "google/GNM",
+      "anthropics/rattle",
+      "Leonxlnx/cinetic",
+      "fastrepl/anarlog",
+      "Ray-lea/Argus"
+    ],
+    "source": "https://www.youtube.com/watch?v=sc-jtlUkm-8"
+  },
+  {
     "number": 142,
     "date": "2026-12-19",
     "title": "桌面语音控制、安全评估、精简代码、上下文管理与 Rust 游戏",

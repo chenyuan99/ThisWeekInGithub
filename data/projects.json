@@ -1,4 +1,66 @@
 {
+  "google/GNM": {
+    "name": "GNM",
+    "category": [
+      "3D modeling",
+      "3D 建模"
+    ],
+    "description": [
+      "Google’s GNM Head lets you adjust the shape, pose and expression of a 3D human head.",
+      "通过 Google 的 GNM Head 模型，可以调整三维人头的形状、姿态和表情。"
+    ],
+    "color": "#ffffff",
+    "icon": "gnm.svg"
+  },
+  "anthropics/rattle": {
+    "name": "Rattle",
+    "category": [
+      "Programming languages",
+      "编程语言"
+    ],
+    "description": [
+      "Anthropic’s experimental language pairs Rust-like syntax with proofs that can cover the compiled program.",
+      "Anthropic 推出的实验性语言，语法类似 Rust，可将程序正确性证明延伸到编译后的机器码。"
+    ]
+  },
+  "Leonxlnx/cinetic": {
+    "name": "Cinetic",
+    "category": [
+      "Motion design",
+      "动效设计"
+    ],
+    "description": [
+      "A skill that guides coding agents through creating animated graphics and product launch videos with code.",
+      "指导编程智能体用代码制作动态图形和产品发布短片的技能。"
+    ],
+    "color": "#ffffff",
+    "icon": "cinetic.svg"
+  },
+  "fastrepl/anarlog": {
+    "name": "Anarlog",
+    "category": [
+      "Meeting notes",
+      "会议笔记"
+    ],
+    "description": [
+      "Take meeting notes offline and store them locally without inviting a recording bot to the call.",
+      "无需邀请录音机器人加入通话，就能离线记录会议内容，并将笔记保存在本地。"
+    ],
+    "color": "#ffffff"
+  },
+  "Ray-lea/Argus": {
+    "name": "Argus",
+    "category": [
+      "System monitoring",
+      "系统监控"
+    ],
+    "description": [
+      "A Windows task manager built with Rust and GPUI Kit for tracking processes and resource usage.",
+      "用 Rust 和 GPUI Kit 开发的 Windows 任务管理器，可查看进程和系统资源占用情况。"
+    ],
+    "color": "#ffffff",
+    "icon": "argus.svg"
+  },
   "walidboulanouar/freefall": {
     "name": "Freefall",
     "category": [

@@ -75,6 +75,9 @@ const openIssue = (n) => {
   assert.equal(count(".episode"), 1);
   $(".episode").click();
 };
+openIssue(143);
+assert.match($("iframe").src, /sc-jtlUkm-8/);
+assert.equal(count(".repo"), 5);
 openIssue(142);
 assert.match($("iframe").src, /xmRKlzMYS_w/);
 assert.equal(count(".repo"), 5);

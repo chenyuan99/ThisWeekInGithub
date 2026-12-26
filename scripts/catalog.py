@@ -51,7 +51,8 @@ class Edition:
         }
         if self.source not in valid.get(self.creator, []) and not (
             self.creator == "itcoffee66" and re.fullmatch(
-                r"https://www\.bilibili\.com/video/BV[0-9A-Za-z]{10}/", self.source)
+                r"https://www\.(?:bilibili\.com/video/BV[0-9A-Za-z]{10}/|youtube\.com/watch\?v=[a-zA-Z0-9_-]{11})",
+                self.source)
         ):
             raise ValueError("Unexpected attribution URL")
         if not self.projects or len({canonical(p) for p in self.projects}) != len(self.projects):

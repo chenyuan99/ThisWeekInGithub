@@ -19,6 +19,14 @@ The Saturday archive job runs `python3 -B -m scripts.icons` after article sync. 
 
 Review the new data/icons.json entries and local dist/icons/auto-*.png images together. Each source is pinned to a commit. Verify identity and usage guidance, inspect the preview at 48 px and remove false positives with their unreferenced files. To prevent retries for a rejected candidate, supply a curated logo or icon. The site still builds offline and uses initials for missing artwork.
 
+### Issue 143 artwork
+
+- [GNM](https://github.com/google/GNM/blob/69a73d4e70c0daacdb2af9e71cc8e52260868781/docs/index.html) — decoded the official site's embedded SVG favicon
+- Rattle — initials; no project mark found
+- [Cinetic](https://github.com/Leonxlnx/cinetic/blob/3f7836b6b7b49f09c4b9768d8930b1ca8004164b/docs/brand/mark-light.svg) — expanded the viewBox for the requested clear space on white
+- [Anarlog](https://github.com/fastrepl/anarlog/blob/5ee4d9c3aa5f2ad2f400205c39d871af3a092851/agent-plugins/anarlog/assets/icon.png) — plugin icon normalized by the weekly collector
+- [Argus](https://github.com/Ray-lea/Argus/blob/c53199866aa5dfd198665b6b3713cd077e2d4a07/resources/logo.svg) — project logo
+
 ### Issue 142 artwork
 
 - [Freefall](https://github.com/walidboulanouar/freefall/blob/67d375713405aab12cea4bc5eadab121d822af71/docs/favicon.svg) — site favicon

@@ -104,7 +104,8 @@ def sync(path=DATA, fetch=download):
                 title = names + (" 等" if len(projects) > 3 else "")
                 by_number[number] = dict(number=number, date=date, title=title,
                                          projects=projects, source=source)
-        if row and (not row.get("source") or row["source"].startswith("https://www.bilibili.com/")):
+        if row and (not row.get("source") or row["source"].startswith(
+                ("https://www.bilibili.com/", "https://www.youtube.com/"))):
             row["source"] = source
 
     if by_number == existing:
