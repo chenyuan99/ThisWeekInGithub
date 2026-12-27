@@ -22,20 +22,39 @@ jobs:
   traceability:
     runs-on: ubuntu-latest
     timeout-minutes: 12
+    env:
+      OPENSPEC_TELEMETRY: '0'
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: 24
+      - run: npm install --prefix "$RUNNER_TEMP/openspec" --no-save --package-lock=false --ignore-scripts --no-audit @fission-ai/openspec@2.4.2
       - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830
         id: cache
         with:
           path: ~/.cargo/bin/duvet
-          key: duvet-linux-0.4-v1
+          key: duvet-linux-0.4.3-v1
       - if: steps.cache.outputs.cache-hit != 'true'
         run: cargo install duvet --locked --debug --version "=0.4.3"
-      - run: duvet report
-      - run: python3 -B -m scripts.check_coverage
+      - name: Check clean inputs and traceability fixtures
+        run: |
+          test ! -e .duvet/requirements
+          test ! -e .duvet/reports
+          python3 -B -m unittest discover -s tests/traceability
+      - id: extraction
+        run: python3 -I scripts/vendor/check_requirements.py --baseline .duvet/requirements.jsonl
+      - if: ${{ !cancelled() && steps.extraction.outcome != 'skipped' }}
+        run: '"$RUNNER_TEMP/openspec/node_modules/.bin/openspec" validate --all --strict'
+      - id: report
+        if: ${{ !cancelled() && steps.extraction.outcome != 'skipped' }}
+        run: duvet report --ci --require-citations --require-tests
+      - if: ${{ !cancelled() && steps.report.outcome != 'skipped' }}
+        run: python3 -B -m scripts.check_coverage
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: ${{ !cancelled() && steps.report.outcome != 'skipped' }}
         with:
           name: pipeline-coverage
           path: .duvet/reports/

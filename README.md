@@ -54,4 +54,26 @@ Review the proposed diff before merging. Each creator counts once per repository
 
 Run `python3 -B -m scripts.quality` before submitting. Project entries default to discovered. Set status to verified only with reviewer, reviewedOn (YYYY-MM-DD) and an HTTPS evidence link. A tested entry also needs a testRecord describing the version, environment, procedure and outcome. Reviewers must check the evidence themselves.
 
-CI runs `duvet report` against [the weekly specification](openspec/specs/weekly-pipeline/spec.md). Download pipeline-coverage from the Validate site run to inspect the HTML and JSON reports.
+### Check weekly requirements
+
+Validate site checks every PR and push to main. Its traceability job covers the [weekly specification](openspec/specs/weekly-pipeline/spec.md) registered in [.duvet/config.toml](.duvet/config.toml). For [OpenSpec #2200](https://github.com/Fission-AI/OpenSpec/issues/2200), keep one testable obligation per stable heading and put uppercase MUST or SHALL in the mandatory body. Preserve RFC 2119/8174 intent. The lowercase “optional” in Icons describes missing artwork and can stay as written.
+
+Use Python 3.11+, Node 24 and stable Rust in a clean checkout. Install the tools once, then run the checks offline from the repository root.
+
+```sh
+npm install --no-save --package-lock=false --ignore-scripts @fission-ai/openspec@2.4.2 jsdom@24.1.3
+cargo install duvet --locked --debug --version '=0.4.3'
+cargo install --list | grep '^duvet v0.4.3:'
+```
+
+```sh
+python3 -B -m unittest discover -s tests/traceability
+python3 -I scripts/vendor/check_requirements.py --baseline .duvet/requirements.jsonl
+OPENSPEC_TELEMETRY=0 node_modules/.bin/openspec validate --all --strict
+duvet report --ci --require-citations --require-tests
+python3 -B -m scripts.check_coverage
+```
+
+Start each report without generated `.duvet/requirements/` or `.duvet/reports/` directories. Keep the tracked JSONL file. The [shared checker](scripts/vendor/README.md) extracts fresh quotes in temporary directories. Warnings invite review. Findings and tool errors fail CI. Review the separate HTML and JSON reports in the **pipeline-coverage** artifact for both implementation and test references. Check the cited code and assertions and run the [behavioral tests](#test) separately.
+
+For intentional spec changes, run `python3 -I scripts/vendor/check_requirements.py --print-inventory` and inspect the exit status and each target, heading, strength and normalized quote against [.duvet/requirements.jsonl](.duvet/requirements.jsonl). Output can be partial on failure. Review each addition, removal or change, edit only approved rows by hand and update both citations. Never redirect output into the baseline. Review changes to registration, source roles, checker and workflow together with the inventory.

@@ -1,0 +1,6 @@
+["openspec/specs/weekly-pipeline/spec.md#requirement-attribution", "Requirement: Attribution", "MUST", "The index MUST count a creator once per repository across issues and platforms."]
+["openspec/specs/weekly-pipeline/spec.md#requirement-history", "Requirement: History", "MUST", "The collector MUST preserve an existing dated snapshot and reject incomplete runs during outages."]
+["openspec/specs/weekly-pipeline/spec.md#requirement-icons", "Requirement: Icons", "MUST", "Discovery MUST preserve curated artwork and keep missing images optional."]
+["openspec/specs/weekly-pipeline/spec.md#requirement-identity", "Requirement: Identity", "MUST", "The pipeline MUST identify each edition by creator and issue and normalize repository paths case-insensitively."]
+["openspec/specs/weekly-pipeline/spec.md#requirement-review", "Requirement: Review", "MUST", "The publisher MUST reject elevated editorial claims without evidence."]
+["openspec/specs/weekly-pipeline/spec.md#requirement-video", "Requirement: Video", "MUST", "Discovery MUST preserve curated identifiers and reject conflicting episode matches."]
