@@ -1,0 +1,6 @@
+schema: spec-driven
+rules:
+  specs:
+    - Keep each weekly pipeline requirement under a stable heading with one testable obligation and a concrete scenario.
+    - Put uppercase MUST or SHALL in the mandatory body. Preserve RFC 2119/8174 strength, including negation. Do not promote advice, permissions or ordinary prose.
+    - Check fresh Duvet extraction against .duvet/requirements.jsonl and verify both implementation and test references. Run behavioral tests separately.
