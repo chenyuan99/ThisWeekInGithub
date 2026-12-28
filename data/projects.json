@@ -190,5 +190,60 @@
     ],
     "color": "#ffe2cf",
     "logo": "<path fill=\"#ec6427\" d=\"M2 2h20v6H2zm0 8h8v12H2zm10 0h10v12H12z\"/>"
+  },
+  "EverMind-AI/EverOS": {
+    "name": "EverOS",
+    "category": [
+      "Agent memory",
+      "智能体记忆"
+    ],
+    "description": [
+      "Give AI agents long-term memory so they can reuse what they learned from earlier tasks.",
+      "让智能体保留长期记忆，在新任务中复用以往的经验。"
+    ]
+  },
+  "esengine/DeepSeek-Reasonix": {
+    "name": "DeepSeek-Reasonix",
+    "category": [
+      "Coding agents",
+      "编程智能体"
+    ],
+    "description": [
+      "A terminal coding agent that uses DeepSeek’s prefix cache to reuse context across requests.",
+      "在终端里用 DeepSeek 编程，借助前缀缓存让多次请求复用相同的上下文。"
+    ]
+  },
+  "heygen-com/hyperframes": {
+    "name": "HyperFrames",
+    "category": [
+      "Video creation",
+      "视频制作"
+    ],
+    "description": [
+      "Build animations with HTML, CSS and JavaScript, then render them locally as MP4 videos.",
+      "用 HTML、CSS 和 JavaScript 制作动画，再在本地渲染成 MP4 视频。"
+    ]
+  },
+  "Lum1104/Understand-Anything": {
+    "name": "Understand-Anything",
+    "category": [
+      "Code visualization",
+      "代码可视化"
+    ],
+    "description": [
+      "Explore a repository through an interactive graph of files, functions and their dependencies.",
+      "通过交互式图谱查看代码仓库中的文件、函数及其依赖关系。"
+    ]
+  },
+  "Imbad0202/academic-research-skills": {
+    "name": "Academic Research Skills",
+    "category": [
+      "Academic research",
+      "学术研究"
+    ],
+    "description": [
+      "Claude Code skills for reviewing literature, drafting papers and revising manuscripts.",
+      "一组用于文献调研、论文起草和改稿的 Claude Code 技能。"
+    ]
   }
 }
