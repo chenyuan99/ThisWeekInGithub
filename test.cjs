@@ -78,15 +78,19 @@ const openIssue = (n) => {
 openIssue(143);
 assert.match($("iframe").src, /sc-jtlUkm-8/);
 assert.equal(count(".repo"), 5);
+assert.equal(
+  $(".credits a").href,
+  "https://itcoffee66.github.io/githubweekly/143.html",
+);
 openIssue(142);
 assert.match($("iframe").src, /xmRKlzMYS_w/);
 assert.equal(count(".repo"), 5);
 $('[data-platform="Bilibili"]').click();
-assert.match($("iframe").src, /BV1WiUvzLE1o/);
+assert.match($("iframe").src, /bvid=BV1WiUvzLE1o&cid=44565925103/);
 openIssue(141);
 assert.match($("iframe").src, /_NIE5FS_tF8/);
 $('[data-platform="Bilibili"]').click();
-assert.match($("iframe").src, /BV18GyPzdEiH/);
+assert.match($("iframe").src, /bvid=BV18GyPzdEiH&p=1/);
 assert.equal(count(".repo"), 5);
 $(".repo .save").click();
 assert.equal($(".repo .save").getAttribute("aria-pressed"), "true");
@@ -95,6 +99,10 @@ assert.match($("iframe").src, /bilibili/);
 assert.equal(count(".players button"), 1);
 $("#language").click();
 page("archive");
+openIssue(143);
+assert.match($("iframe").src, /bvid=BV11dSgzEEtt&cid=44776816768/);
+assert.equal($(".players a").href, "https://www.bilibili.com/video/BV11dSgzEEtt/");
+assert.match($(".credits a").textContent, /阅读原文/);
 openIssue(141);
 assert.match($("iframe").src, /bilibili/);
 openIssue(videos.find((v) => v.youtube && !v.bilibili).number);

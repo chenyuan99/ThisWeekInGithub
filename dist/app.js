@@ -118,7 +118,8 @@ function showIssue(i, provider = platform(episodes[i])) {
     ? "https://www.youtube-nocookie.com/embed/" + e.youtube + "?autoplay=1"
     : "https://player.bilibili.com/player.html?bvid=" +
       e.bilibili +
-      "&page=1&autoplay=1";
+      (e.bilibiliCid ? "&cid=" + e.bilibiliCid : "&p=1") +
+      "&autoplay=1";
   const choices = ["YouTube", "Bilibili"].filter((p) => e[p.toLowerCase()]);
   const controls = choices
     .map(

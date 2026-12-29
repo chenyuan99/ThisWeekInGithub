@@ -21,11 +21,16 @@ function unique(rows, field) {
 unique(videos, "number");
 unique(videos, "youtube");
 unique(videos, "bilibili");
+unique(videos, "bilibiliCid");
 unique(issues, "number");
 for (const v of videos) {
   assert(v.youtube || v.bilibili);
   if (v.youtube !== undefined) assert(/^[\w-]{11}$/.test(v.youtube));
   if (v.bilibili !== undefined) assert(/^BV[a-zA-Z0-9]{10}$/.test(v.bilibili));
+  if (v.bilibiliCid !== undefined) {
+    assert(v.bilibili && typeof v.bilibiliCid === "string");
+    assert(/^[1-9]\d*$/.test(v.bilibiliCid));
+  }
   if (v.topics)
     assert(
       v.topics.length === 2 && v.topics.every((s) => typeof s === "string"),
