@@ -78,6 +78,10 @@ const openIssue = (n) => {
 openIssue(143);
 assert.match($("iframe").src, /sc-jtlUkm-8/);
 assert.equal(count(".repo"), 5);
+assert.equal(
+  $(".credits a").href,
+  "https://itcoffee66.github.io/githubweekly/143.html",
+);
 openIssue(142);
 assert.match($("iframe").src, /xmRKlzMYS_w/);
 assert.equal(count(".repo"), 5);
@@ -95,6 +99,9 @@ assert.match($("iframe").src, /bilibili/);
 assert.equal(count(".players button"), 1);
 $("#language").click();
 page("archive");
+openIssue(143);
+assert.match($("iframe").src, /bvid=BV11dSgzEEtt/);
+assert.match($(".credits a").textContent, /阅读原文/);
 openIssue(141);
 assert.match($("iframe").src, /bilibili/);
 openIssue(videos.find((v) => v.youtube && !v.bilibili).number);
